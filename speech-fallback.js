@@ -21,6 +21,19 @@
     return ctx;
   }
 
+  async function localBackend(){
+    // Exposing navigator.gpu does not mean a usable adapter exists. A failed
+    // WebGPU initialization can poison the runtime before the WASM retry.
+    if(typeof navigator.gpu?.requestAdapter!=="function")return "wasm";
+    let timer;
+    try{
+      const adapter=await Promise.race([navigator.gpu.requestAdapter(),
+        new Promise(resolve=>{timer=setTimeout(()=>resolve(null),1500);})]);
+      return adapter?"webgpu":"wasm";
+    }catch{return "wasm";}
+    finally{clearTimeout(timer);}
+  }
+
   async function loadModel(){
     if(transcriber)return transcriber;
     if(modelPromise)return modelPromise;
@@ -35,8 +48,7 @@
           status(statusText(`Preparando escucha… ${pct}%`,`Preparing speech… ${pct}%`,`Preparando escuta… ${pct}%`),"loading");
         }
       };
-      const opts={progress_callback};
-      if(navigator.gpu)opts.device="webgpu";
+      const opts={progress_callback,device:await localBackend()};
       try{
         // Whisper Base is noticeably more accurate with short questions and Rioplatense Spanish.
         transcriber=await pipeline("automatic-speech-recognition","onnx-community/whisper-base",opts);
