@@ -31,6 +31,11 @@ jobs:
         # GitHub Ubuntu runners include Chromium's standard shared libraries.
         # Avoid an apt transaction that can stall the whole regression run.
         run: npx playwright install chromium
+      - name: Install complete audio decoder for recording integrity checks
+        timeout-minutes: 3
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
       - name: Semantic adversarial coverage by language and seeded batch
         run: |
           ROBOTITO_AUDIT_SEED=17 ROBOTITO_AUDIT_BATCH=0 ROBOTITO_AUDIT_CASES=120 npm run test:semantic:audit
