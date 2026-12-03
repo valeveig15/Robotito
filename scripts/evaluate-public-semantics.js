@@ -13,7 +13,7 @@ const report={schemaVersion:1,source:"MASSIVE 1.0 test partition (Amazon Science
  softwareCommit:execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim(),
  plannerSha256:hash(fs.readFileSync(require.resolve("../semantic-planner.js"))),
  scope:"Coarse intent routing only; no claim of slot, factual answer, speech or open-language accuracy",
- tunedOnTheseResults:false,perLanguage:{},uniqueParallelIds:0,rows:[]};
+ tunedOnTheseResults:null,tuningHistoryVerified:false,perLanguage:{},uniqueParallelIds:0,rows:[]};
 const ids=new Set();
 for(const locale of locales){
  const bytes=fs.readFileSync(path.join(directory,locale+".jsonl"));
