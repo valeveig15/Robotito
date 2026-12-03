@@ -3,11 +3,7 @@ name: Two-hour native class recording
 on:
   pull_request:
     branches: [main]
-    paths:
-      - .github/workflows/class-endurance.yml
-      - tests/p12-class-endurance-browser.js
-      - class-audio.js
-      - class-audio-journal.js
+    types: [labeled]
   workflow_dispatch:
 
 permissions:
@@ -15,6 +11,8 @@ permissions:
 
 jobs:
   native-recording:
+    # Opt in once; unrelated documentation pushes must not restart two hours.
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'validate-two-hour-recording'
     runs-on: ubuntu-24.04
     timeout-minutes: 140
     steps:
