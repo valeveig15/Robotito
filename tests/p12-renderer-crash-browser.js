@@ -1,9 +1,22 @@
 "use strict";
 const assert=require("node:assert/strict");
+const fs=require("node:fs");
 const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 const {committedAudioDigest}=require("./class-audio-test-digest.js");
+// An intentional renderer crash can spend minutes writing a Linux core dump
+// before CDP observes its death. Filter memory only in this test process and
+// its future browser children; no host-wide setting or crash event is faked.
+// https://github.com/microsoft/playwright/issues/44094
+let previousCoreDumpFilter;
+if(process.platform==="linux"&&fs.existsSync("/proc/self/coredump_filter")){
+ previousCoreDumpFilter=fs.readFileSync("/proc/self/coredump_filter","utf8").trim();
+ fs.writeFileSync("/proc/self/coredump_filter","0");
+ assert.equal(parseInt(fs.readFileSync("/proc/self/coredump_filter","utf8"),16),0);
+}
 runBrowserTest("p12-renderer-crash",async test=>{
  const {context,baseURL}=test;let page=test.page;
+ test.report.coreDumpFilter=previousCoreDumpFilter===undefined?{applied:false,reason:"kernel control unavailable"}:{
+  previous:previousCoreDumpFilter,applied:"0",scope:"test process and inherited browser children"};
  assert.equal(test.engineName,"chromium","Renderer crash control requires Chromium CDP");
  const open=async()=>{
   await page.goto(baseURL,{waitUntil:"domcontentloaded"});await page.waitForFunction(()=>ROBOTITO_MEMORY.active);
@@ -59,4 +72,6 @@ runBrowserTest("p12-renderer-crash",async test=>{
  });assert.equal(test.report.replayed,true);await context.setOffline(false);
  test.report.scope="Native Chromium renderer crash via CDP; generated audio; no graceful pagehide, no physical power-loss claim";
  console.log(JSON.stringify({passed:true,before:test.report.before,after:test.report.after,recovered:test.report.recovered}));
-}).catch(error=>{console.error(error);process.exitCode=1;});
+}).catch(error=>{console.error(error);process.exitCode=1;}).finally(()=>{
+ if(previousCoreDumpFilter!==undefined)fs.writeFileSync("/proc/self/coredump_filter","0x"+previousCoreDumpFilter);
+});
