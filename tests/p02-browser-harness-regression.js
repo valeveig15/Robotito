@@ -1,16 +1,27 @@
 "use strict";
 const assert=require("node:assert/strict"),fs=require("node:fs"),os=require("node:os"),path=require("node:path");
 const {spawnSync}=require("node:child_process");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 (async()=>{
   const directory=fs.mkdtempSync(path.join(os.tmpdir(),"p02-browser-evidence-"));
   try{
+    let polls=0;
+    assert.equal(await waitForAsyncCondition({evaluate:async()=>++polls>=3},()=>{},null,{polling:1}),true);
+    assert.equal(polls,3,"False async results must be polled again");
+    await assert.rejects(()=>waitForAsyncCondition({evaluate:async()=>false},()=>{},null,{timeout:20,polling:1}),/condition exceeded/);
+    await assert.rejects(()=>waitForAsyncCondition({evaluate:()=>new Promise(()=>{})},()=>{},null,{timeout:20}),/condition exceeded/);
+    await assert.rejects(()=>waitForAsyncCondition({evaluate:async()=>{throw Error("read failed");}},()=>{}),/read failed/);
     await assert.rejects(()=>runBrowserTest("fixture",()=>{},{engineName:"typo",directory}),/Unsupported browser/);
     await assert.rejects(()=>runBrowserTest("fixture",()=>{},{cleanupTimeoutMs:0,directory}),/Invalid browser cleanup timeout/);
     let url;
     await assert.rejects(()=>runBrowserTest("fixture",async test=>{
       url=test.baseURL;
       await test.page.goto(test.baseURL);
+      await test.page.evaluate(()=>window.asyncPolls=0);
+      assert.equal(await waitForAsyncCondition(test.page,async()=>{
+        await Promise.resolve();return ++window.asyncPolls>=3;
+      }),true);
+      assert.equal(await test.page.evaluate(()=>window.asyncPolls),3,"Actual browser Promise is awaited before retry");
       test.phase("intentional-failure",7,{synthetic:true});
       throw Error("P02 intentional harness self-check");
     },{directory}),/intentional harness self-check/);

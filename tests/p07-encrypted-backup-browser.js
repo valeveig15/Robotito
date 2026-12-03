@@ -1,7 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 runBrowserTest("p07-encrypted-backup",async test=>{
  const {page,baseURL}=test;
  test.phase("p07-encrypted-backup");
@@ -92,7 +92,7 @@ runBrowserTest("p07-encrypted-backup",async test=>{
  });
  await page.locator("#memoryBackupRestorePassword").fill(password);
  await page.locator("#memoryBackupFile").setInputFiles(saved);
- await page.waitForFunction(async()=>{
+ await waitForAsyncCondition(page,async()=>{
   const store=window.ROBOTITO_STORE;
   return !!store?.getRecord&&!(await store.getRecord("p07-after-encrypted-export"))&&
    !!(await store.getRecord("p07-encrypted-memory"));

@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 runBrowserTest("p06-voices",async test=>{
  const {page,baseURL}=test;let checks=0;
  const eq=(a,b,m)=>{assert.deepEqual(a,b,m);checks++;};
@@ -139,7 +139,7 @@ runBrowserTest("p06-voices",async test=>{
  eq(await page.evaluate(()=>document.querySelector('#voiceSampleAudio').paused),true,"Reload never autoplays personal recording");
  eq(await page.locator('#voiceSampleConsent').isChecked(),false,"New recordings require fresh consent after reload");
  await page.locator('.voice-sample-options summary').click();await page.click('#deleteVoiceSample');
- await page.waitForFunction(async()=>!(await ROBOTITO_STORE.getRecord("voice-profile-local")));
+ await waitForAsyncCondition(page,async()=>!(await ROBOTITO_STORE.getRecord("voice-profile-local")));
  eq(await page.evaluate(()=>ROBOTITO_STORE.getBlob("voice-sample-local")),null,"Delete removes audio too");
  eq(await page.locator('#voiceSamplePlayback').isHidden(),true);
  test.phase("discard-revoke-storage-failure-and-no-recorder");

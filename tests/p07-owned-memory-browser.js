@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 runBrowserTest("p07-owned-memory",async test=>{
  const {page,context,baseURL}=test;
  test.phase("p07-owned-memory");
@@ -77,7 +77,7 @@ runBrowserTest("p07-owned-memory",async test=>{
  await page.evaluate(()=>window.confirm=()=>true);
  await page.locator(".memory-row").filter({hasText:"Mi color favorito es el violeta"})
   .locator(".p07-memory-actions button").last().click();
- await page.waitForFunction(async id=>!(await window.ROBOTITO_STORE.getRecord(id)),fixture.id);
+ await waitForAsyncCondition(page,async id=>!(await window.ROBOTITO_STORE.getRecord(id)),fixture.id);
  const remaining=await page.evaluate(async ids=>{
   const s=window.ROBOTITO_STORE;
   return {mirror:await s.get("robotito.memories.v2",[]),
@@ -89,7 +89,7 @@ runBrowserTest("p07-owned-memory",async test=>{
  assert.equal(await page.locator("#memoryList").getByText("Mi color favorito es el violeta").count(),0);
  test.phase("p07-bulk-delete-scoped");
  await page.locator("#clearMemoryBtn").click();
- await page.waitForFunction(async id=>!(await window.ROBOTITO_STORE.getRecord(id)),fixture.second);
+ await waitForAsyncCondition(page,async id=>!(await window.ROBOTITO_STORE.getRecord(id)),fixture.second);
  const bulk=await page.evaluate(async id=>{
   const s=window.ROBOTITO_STORE;
   return {other:await s.getRecord(id),mirror:await s.get("robotito.memories.v2",[])};

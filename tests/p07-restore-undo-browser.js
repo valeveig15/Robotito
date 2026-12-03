@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 runBrowserTest("p07-restore-undo",async test=>{
  const {page,baseURL}=test;
  test.phase("p07-undo");
@@ -83,7 +83,7 @@ runBrowserTest("p07-restore-undo",async test=>{
   page.waitForEvent("domcontentloaded",{timeout:20000}),
   page.locator("#undoMemoryRestore").click()
  ]);
- await page.waitForFunction(async()=>{
+ await waitForAsyncCondition(page,async()=>{
   const s=window.ROBOTITO_STORE;
   return !!s?.getRestoreUndoInfo&&!(await s.getRestoreUndoInfo())&&
    (await s.getRecord("p07-after"))?.owner==="Bob";
@@ -101,7 +101,7 @@ runBrowserTest("p07-restore-undo",async test=>{
  await page.waitForFunction(()=>!document.getElementById("discardMemoryUndo").disabled);
  await page.evaluate(()=>window.confirm=()=>true);
  await page.locator("#discardMemoryUndo").click();
- await page.waitForFunction(async()=>!(await window.ROBOTITO_STORE.getRestoreUndoInfo()),null,{timeout:10000});
+ await waitForAsyncCondition(page,async()=>!(await window.ROBOTITO_STORE.getRestoreUndoInfo()),null,{timeout:10000});
  assert.equal(await page.locator("#undoMemoryRestore").isDisabled(),true);
  assert.deepEqual(test.report.pageErrors,[]);
  test.report.result={atomicRollback:true,cyclicFailureSafe:true,binaryPreserved:true,

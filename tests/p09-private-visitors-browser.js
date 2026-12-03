@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 runBrowserTest("p09-private-visitors",async test=>{
  const {page,baseURL}=test;
  test.phase("p09-browser-consent");
@@ -65,7 +65,7 @@ runBrowserTest("p09-private-visitors",async test=>{
  await page.locator(".p09-visitor-privacy summary").click();
  await page.evaluate(()=>{window.confirm=()=>true;window.prompt=()=>"BORRAR VISITAS";});
  await page.locator("#visitorForgetBtn").click();
- await page.waitForFunction(async()=>!(await window.ROBOTITO_STORE.get("robotito.visitors.v1",null)));
+ await waitForAsyncCondition(page,async()=>!(await window.ROBOTITO_STORE.get("robotito.visitors.v1",null)));
  assert.equal(await page.evaluate(()=>window.ROBOTITO_VISITORS.locked()),true);
  assert.deepEqual(test.report.pageErrors,[]);
  test.report.result={encrypted:true,noConsentPersistence:true,lockedByDefault:true,
