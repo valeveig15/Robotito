@@ -4,7 +4,9 @@
 const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),assert=require("node:assert/strict");
 const {spawn,execFileSync}=require("node:child_process"),{chromium}=require("playwright");
 const root=path.resolve(__dirname,".."),directory=path.resolve(process.argv[2]||"test-results/public-corpora/fleurs");
-const destination=path.join(directory,"robotito-asr-evaluation.json");
+const reportName=process.argv.find(arg=>arg.startsWith("--report="))?.slice(9)||"robotito-asr-evaluation.json";
+assert.match(reportName,/^[a-zA-Z0-9_-]+\.json$/,"Report must be a plain JSON basename");
+const destination=path.join(directory,reportName);
 function words(text){return String(text).normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu," ").trim().split(/\s+/).filter(Boolean);}
 function distance(reference,hypothesis){
  const a=words(reference),b=words(hypothesis);let prev=Array.from({length:b.length+1},(_,i)=>i);
@@ -22,6 +24,7 @@ function aggregateRows(rows){
  return groups;
 }
 function validateResume(previous,manifest,sourceSha256){
+ assert.equal(previous.protocolVersion,2,"Resume requires the same timing measurement protocol");
  assert.equal(previous.source,manifest.source,"Cannot mix corpus versions");
  assert.equal(previous.selection,manifest.selection,"Cannot mix sampling policies");
  assert.equal(previous.sourceSha256,sourceSha256,"Cannot mix different ASR implementations");
@@ -37,8 +40,10 @@ function validateResume(previous,manifest,sourceSha256){
 }
 async function main(){
  const manifest=JSON.parse(fs.readFileSync(path.join(directory,"manifest.json"),"utf8"));
- const report={schemaVersion:1,dataset:"FLEURS",source:manifest.source,license:manifest.license,
+ const report={schemaVersion:1,protocolVersion:2,dataset:"FLEURS",source:manifest.source,license:manifest.license,
   selection:manifest.selection,physicalHardware:false,sourceType:"public prerecorded human speech into Web Audio MediaStream",
+  inputProcessing:"Unmodified corpus amplitude; no getUserMedia microphone AGC, noise suppression or echo cancellation",
+  timingMethod:"Real performance.now intervals between production processing/listening callbacks; afterAudioMs includes a deliberate >=4s settling wait and is not inference latency",
   softwareCommit:execFileSync("git",["rev-parse","HEAD"],{encoding:"utf8"}).trim(),
   sourceSha256:crypto.createHash("sha256").update(fs.readFileSync(path.join(root,"speech-fallback.js"))).digest("hex"),
   status:"running",startedAt:new Date().toISOString(),modelRequests:[],rows:[],perLanguage:{}};
@@ -66,10 +71,10 @@ async function main(){
   await page.locator("#activateAudio").click();await page.waitForFunction(()=>window.publicDestination);
   const loadStart=performance.now();
   const loading=page.evaluate(async()=>{
-   window.publicRows=[];window.publicStatus={};
-   const statusCallback=(text,kind)=>{publicStatus={text,kind,at:performance.now()};};
+   window.publicRows=[];window.publicStatus={};window.publicStatusHistory=[];
+   const statusCallback=(text,kind)=>{publicStatus={text,kind,at:performance.now()};publicStatusHistory.push(publicStatus);};
    const started=await RobotitoLocalASR.start({stream:publicDestination.stream,lang:"es",
-    onTranscript:(text,meta)=>{publicRows.push({text,meta,at:performance.now()});},statusCallback});
+    onTranscript:(text,meta)=>{publicRows.push({text,meta,at:performance.now(),epochAt:Date.now()});},statusCallback});
    window.publicASRReady=started;return started;
   });
   let timer;
@@ -84,7 +89,7 @@ async function main(){
    const bytes=fs.readFileSync(file);assert.equal(crypto.createHash("sha256").update(bytes).digest("hex"),clip.sha256);
    const started=performance.now();
    const outcome=await page.evaluate(async({file,language})=>{
-    RobotitoLocalASR.pause(true);RobotitoLocalASR.setLanguage(language);publicRows=[];RobotitoLocalASR.pause(false);
+    RobotitoLocalASR.pause(true);RobotitoLocalASR.setLanguage(language);publicRows=[];publicStatusHistory=[];RobotitoLocalASR.pause(false);
     const bytes=Uint8Array.from(atob(file),x=>x.charCodeAt(0)),buffer=await publicContext.decodeAudioData(bytes.buffer);
     const source=publicContext.createBufferSource();source.buffer=buffer;source.connect(publicDestination);
     const start=performance.now();await new Promise(resolve=>{source.onended=resolve;source.start();});
@@ -98,8 +103,15 @@ async function main(){
      if(now-ended>180000){timedOut=true;break;}
      await new Promise(resolve=>setTimeout(resolve,250));
     }
+    let processingAt=null;const inferenceMs=[];
+    for(const event of publicStatusHistory){
+     if(event.kind==="processing")processingAt=event.at;
+     else if(event.kind==="listening"&&processingAt!==null){inferenceMs.push(event.at-processingAt);processingAt=null;}
+    }
     return {durationSeconds:buffer.duration,text:publicRows.map(x=>x.text).join(" "),segments:publicRows.length,
-     elapsedMs:performance.now()-start,afterAudioMs:performance.now()-ended,timedOut,status:publicStatus.kind};
+     elapsedMs:performance.now()-start,afterAudioMs:performance.now()-ended,timedOut,status:publicStatus.kind,
+     inferenceMs,transcriptTiming:publicRows.map(row=>({fromPlaybackStartMs:row.at-start,fromFileEndMs:row.at-ended,
+      afterSegmentFinalizedMs:row.meta?.endedAt?row.epochAt-row.meta.endedAt:null,segmentDurationSeconds:row.meta?.duration??null}))};
    },{file:bytes.toString("base64"),language:clip.language});
    const row={id:clip.id,language:clip.language,sha256:clip.sha256,...outcome,...distance(clip.reference,outcome.text),wallMs:performance.now()-started};
    report.rows.push(row);report.perLanguage=aggregateRows(report.rows);
