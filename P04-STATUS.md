@@ -2,6 +2,10 @@
 
 Revisión: 5 de noviembre de 2026. Requisito: punto 04 de `Robotito_82_pedidos_completos-1.docx`.
 
+Evaluación adicional 29/11/2026: Whisper Base real completó un piloto de 60 grabaciones públicas FLEURS en seis idiomas, con inferencia sin red tras cargar el modelo. WER ponderado: 481/1.493 palabras (32,2 %); siete archivos quedaron sin transcripción. Se corrigió la selección de WebGPU cuando la API existe pero no hay adaptador, incluyendo consulta rechazada o bloqueada. [Resultados, método y límites](P01-P12-EXTERNAL-VALIDATION.md#voz-whisper-real-sobre-fleurs).
+
+El 03/12 terminó una repetición de esos mismos 60 archivos para medir tiempos: 56 intervalos de procesamiento, mediana 3,94 s y p95 observado 4,69 s en CPU compartida; siete archivos sin texto. Su WER fue 473/1.493 (31,7 %), conservado por separado del primer piloto. No son nuevas muestras independientes ni una medición de micrófonos físicos. [Métricas y denominadores](tests/reports/external-20261129/fleurs-timing-summary.json).
+
 El punto 4 corresponde a **captación y calidad de voz/rostro**. La internacionalización completa corresponde al punto 5 y los estilos de voz al 6. El nombre histórico `test:p04` incluye pruebas compartidas de esas áreas; no modifica la numeración original. El balance anterior se conserva en [P04-LANGUAGE-VOICE-HISTORY.md](P04-LANGUAGE-VOICE-HISTORY.md).
 
 ## Cambios de comportamiento
@@ -23,7 +27,7 @@ Los umbrales de confianza y tiempo son **límites de ingeniería provisionales**
 | Comando o prueba | Qué comprueba | Alcance |
 | --- | --- | --- |
 | `npm run test:p04` | ASR, transcripciones, síntesis, consentimiento, identidad y cancelación | Datos/modelos simulados y funciones de producción |
-| `tests/p04-local-asr-lifecycle-regression.js` | Cierre de recursos, fallo de modelos, reintento y cargas antiguas | 19 comprobaciones; no ejecuta Whisper real |
+| `tests/p04-local-asr-lifecycle-regression.js` | Cierre de recursos, fallo de modelos, reintento, cargas antiguas y consulta GPU | 27 comprobaciones; esta suite unitaria no ejecuta Whisper real |
 | `tests/p04-capture-temporal-regression.js` | Congelación, errores, inferencias atrasadas/reemplazadas y watchdog | 15 comprobaciones con reloj/modelo controlados |
 | `tests/p04-enrollment-capture-regression.js` | Captura válida y cancelada de muestras de rostro/voz | 26 comprobaciones sintéticas |
 | `tests/p04-class-audio-cancellation-regression.js` | Cancelación durante permisos y cierre inmediato de pistas clonadas | 5 comprobaciones sintéticas |

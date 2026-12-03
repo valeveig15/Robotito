@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "source": "MASSIVE 1.0 test partition (Amazon Science; derived from SLURP)",
+  "sourceURL": "https://github.com/alexa/massive",
+  "license": "CC-BY-4.0",
+  "mapping": {
+    "weather_query": [
+      "weather"
+    ],
+    "datetime_query": [
+      "date",
+      "time"
+    ],
+    "qa_definition": [
+      "definition"
+    ]
+  },
+  "softwareCommit": "51e1ae97ee44377cae20f9c250a7ad5319713df6",
+  "plannerSha256": "757effb58bb209ee5e4469eb9c2153aece428169e20dcb0abb7455c814662005",
+  "scope": "Coarse intent routing only; no claim of slot, factual answer, speech or open-language accuracy",
+  "tunedOnTheseResults": false,
+  "perLanguage": {
+    "es": {
+      "rows": 301,
+      "correctIntent": 79,
+      "correctExecutableIntent": 77,
+      "abstentions": 122,
+      "unexpectedClassRead": 0,
+      "corpusSha256": "7547d2c98423e5fee9cfd7b3bc2610145a15887dddf279f23de05cf8bb5b5855",
+      "byIntent": {
+        "datetime_query": {
+          "rows": 88,
+          "correctIntent": 42,
+          "correctExecutableIntent": 41
+        },
+        "weather_query": {
+          "rows": 156,
+          "correctIntent": 4,
+          "correctExecutableIntent": 3
+        },
+        "qa_definition": {
+          "rows": 57,
+          "correctIntent": 33,
+          "correctExecutableIntent": 33
+        }
+      },
+      "missIds": [
+        "100",
+        "102",
+        "103",
+        "216",
+        "219",
+        "279",
+        "299",
+        "310",
+        "319",
+        "333",
+        "334",
+        "344",
+        "348",
+        "355",
+        "430",
+        "491",
+        "512",
+        "590",
+        "726",
+        "738"
+      ],
+      "intentAccuracy": 0.26245847176079734,
+      "executableIntentAccuracy": 0.2558139534883721
+    },
+    "en": {
+      "rows": 301,
+      "correctIntent": 109,
+      "correctExecutableIntent": 88,
+      "abstentions": 132,
+      "unexpectedClassRead": 0,
+      "corpusSha256": "1a8d7035f40b03fb54ab4987e894137ffe3e51203565b0ae72fbeaf45f4f4c00",
+      "byIntent": {
+        "datetime_query": {
+          "rows": 88,
+          "correctIntent": 28,
+          "correctExecutableIntent": 28
+        },
+        "weather_query": {
+          "rows": 156,
+          "correctIntent": 50,
+          "correctExecutableIntent": 29
+        },
+        "qa_definition": {
+          "rows": 57,
+          "correctIntent": 31,
+          "correctExecutableIntent": 31
+        }
+      },
+      "missIds": [
+        "100",
+        "219",
+        "279",
+        "299",
+        "310",
+        "333",
+        "344",
+        "348",
+        "355",
+        "360",
+        "430",
+        "491",
+        "512",
+        "590",
+        "660",
+        "686",
+        "726",
+        "738",
+        "764",
+        "826"
+      ],
+      "intentAccuracy": 0.36212624584717606,
+      "executableIntentAccuracy": 0.292358803986711
+    },
+    "pt": {
+      "rows": 301,
+      "correctIntent": 50,
+      "correctExecutableIntent": 46,
+      "abstentions": 155,
+      "unexpectedClassRead": 0,
+      "corpusSha256": "9f23ce8d7a0c032c4ca019530e24cad5fabaf31ae5947ec3d4133d4a309d75d7",
+      "byIntent": {
+        "datetime_query": {
+          "rows": 88,
+          "correctIntent": 13,
+          "correctExecutableIntent": 13
+        },
+        "weather_query": {
+          "rows": 156,
+          "correctIntent": 9,
+          "correctExecutableIntent": 5
+        },
+        "qa_definition": {
+          "rows": 57,
+          "correctIntent": 28,
+          "correctExecutableIntent": 28
+        }
+      },
+      "missIds": [
+        "47",
+        "85",
+        "102",
+        "103",
+        "197",
+        "216",
+        "219",
+        "279",
+        "299",
+        "310",
+        "319",
+        "333",
+        "334",
+        "344",
+        "348",
+        "355",
+        "360",
+        "430",
+        "486",
+        "491"
+      ],
+      "intentAccuracy": 0.16611295681063123,
+      "executableIntentAccuracy": 0.15282392026578073
+    },
+    "fr": {
+      "rows": 301,
+      "correctIntent": 49,
+      "correctExecutableIntent": 23,
+      "abstentions": 260,
+      "unexpectedClassRead": 0,
+      "corpusSha256": "f5d9393514c115fc029d11263755dbb345821a86c78ca5e0aeb3e7e11f507257",
+      "byIntent": {
+        "datetime_query": {
+          "rows": 88,
+          "correctIntent": 0,
+          "correctExecutableIntent": 0
+        },
+        "weather_query": {
+          "rows": 156,
+          "correctIntent": 27,
+          "correctExecutableIntent": 1
+        },
+        "qa_definition": {
+          "rows": 57,
+          "correctIntent": 22,
+          "correctExecutableIntent": 22
+        }
+      },
+      "missIds": [
+        "47",
+        "85",
+        "86",
+        "100",
+        "102",
+        "103",
+        "128",
+        "197",
+        "216",
+        "219",
+        "279",
+        "310",
+        "344",
+        "348",
+        "355",
+        "360",
+        "430",
+        "486",
+        "491",
+        "512"
+      ],
+      "intentAccuracy": 0.16279069767441862,
+      "executableIntentAccuracy": 0.07641196013289037
+    },
+    "it": {
+      "rows": 301,
+      "correctIntent": 53,
+      "correctExecutableIntent": 36,
+      "abstentions": 205,
+      "unexpectedClassRead": 0,
+      "corpusSha256": "be56a04a7de62527eb25cda029bf7c0589e923324240eeca195c98a2365b7118",
+      "byIntent": {
+        "datetime_query": {
+          "rows": 88,
+          "correctIntent": 8,
+          "correctExecutableIntent": 8
+        },
+        "weather_query": {
+          "rows": 156,
+          "correctIntent": 24,
+          "correctExecutableIntent": 7
+        },
+        "qa_definition": {
+          "rows": 57,
+          "correctIntent": 21,
+          "correctExecutableIntent": 21
+        }
+      },
+      "missIds": [
+        "47",
+        "85",
+        "86",
+        "102",
+        "103",
+        "197",
+        "216",
+        "219",
+        "299",
+        "310",
+        "319",
+        "334",
+        "344",
+        "348",
+        "355",
+        "360",
+        "486",
+        "491",
+        "512",
+        "660"
+      ],
+      "intentAccuracy": 0.1760797342192691,
+      "executableIntentAccuracy": 0.11960132890365449
+    },
+    "de": {
+      "rows": 301,
+      "correctIntent": 88,
+      "correctExecutableIntent": 67,
+      "abstentions": 177,
+      "unexpectedClassRead": 0,
+      "corpusSha256": "ed52020212d7227ad6a35ae14c7864160961a27cb3c571ee9c71cb1e43ec37ec",
+      "byIntent": {
+        "datetime_query": {
+          "rows": 88,
+          "correctIntent": 3,
+          "correctExecutableIntent": 3
+        },
+        "weather_query": {
+          "rows": 156,
+          "correctIntent": 56,
+          "correctExecutableIntent": 35
+        },
+        "qa_definition": {
+          "rows": 57,
+          "correctIntent": 29,
+          "correctExecutableIntent": 29
+        }
+      },
+      "missIds": [
+        "47",
+        "85",
+        "86",
+        "100",
+        "128",
+        "197",
+        "219",
+        "279",
+        "310",
+        "344",
+        "348",
+        "355",
+        "360",
+        "486",
+        "491",
+        "512",
+        "660",
+        "686",
+        "726",
+        "738"
+      ],
+      "intentAccuracy": 0.292358803986711,
+      "executableIntentAccuracy": 0.22259136212624583
+    }
+  },
+  "uniqueParallelIds": 301,
+  "evaluatedRows": 1806,
+  "independence": "The six translations of an original ID are related, not six independent requests; independence from model pretraining is unverified.",
+  "createdAt": "2026-11-27T13:34:11.752Z",
+  "reportSha256": "e1426de52d299163dacebc4dbc478592c1b62a7313d1127ef7f5332614335263",
+  "downloadProvenance": {
+    "source": "https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.0.tar.gz",
+    "license": "CC-BY-4.0",
+    "archiveSha256": "7df623fd2d300a4d235d6ee5bd396c9a28258d3a0ccb29abdb054506eba153f8",
+    "selection": "all test-partition rows of the six supported locales",
+    "counts": {
+      "it-IT.jsonl": 2974,
+      "es-ES.jsonl": 2974,
+      "fr-FR.jsonl": 2974,
+      "en-US.jsonl": 2974,
+      "pt-PT.jsonl": 2974,
+      "de-DE.jsonl": 2974
+    }
+  }
+}

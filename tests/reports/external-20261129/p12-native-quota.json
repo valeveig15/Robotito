@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-29T19:07:56.707Z",
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux"
+  },
+  "source": {
+    "commit": "cb54995776401608d4201822861a42afbe1a3ce2",
+    "dirty": true
+  },
+  "suite": "p12-native-quota",
+  "engine": "chromium",
+  "seed": "17",
+  "status": "passed",
+  "physicalHardware": false,
+  "externalResources": "stubbed",
+  "startedAt": "2026-11-29T19:07:10.439Z",
+  "activeCase": null,
+  "pageErrors": [],
+  "matrices": {},
+  "artifacts": {},
+  "browserVersion": "141.0.7390.37",
+  "persistentProfile": false,
+  "before": {
+    "usage": 50318,
+    "quota": 613621231,
+    "overrideActive": false,
+    "usageBreakdown": [
+      {
+        "storageType": "file_systems",
+        "usage": 0
+      },
+      {
+        "storageType": "indexeddb",
+        "usage": 50318
+      },
+      {
+        "storageType": "cache_storage",
+        "usage": 0
+      },
+      {
+        "storageType": "service_workers",
+        "usage": 0
+      }
+    ]
+  },
+  "limited": {
+    "usage": 50318,
+    "quota": 51342,
+    "overrideActive": true,
+    "usageBreakdown": [
+      {
+        "storageType": "file_systems",
+        "usage": 0
+      },
+      {
+        "storageType": "indexeddb",
+        "usage": 50318
+      },
+      {
+        "storageType": "cache_storage",
+        "usage": 0
+      },
+      {
+        "storageType": "service_workers",
+        "usage": 0
+      }
+    ]
+  },
+  "failure": {
+    "aborts": [
+      {
+        "name": "QuotaExceededError",
+        "message": "",
+        "at": 1795979261557
+      },
+      {
+        "name": "QuotaExceededError",
+        "message": "",
+        "at": 1795979261561
+      }
+    ],
+    "sharedTrackLive": true,
+    "clonesEnded": true,
+    "drafts": [
+      {
+        "id": "a2021406-4ddd-428d-a7f1-437b0b9f4b82",
+        "sessionId": "native-quota",
+        "subject": "Quota",
+        "topic": "Generated audio",
+        "startedAt": 1795979231554,
+        "mimeType": "audio/webm;codecs=opus",
+        "chunkCount": 19,
+        "committedBytes": 352560,
+        "lastChunkAt": 1795979260709,
+        "status": "recording",
+        "leaseUntil": 1795979275710,
+        "version": 25
+      }
+    ],
+    "saved": [],
+    "status": "No pude finalizar el audio. Revisá las grabaciones interrumpidas."
+  },
+  "committedDigest": {
+    "bytes": 352560,
+    "sha256": "584bf50bdfd98dc33fce9c51e92290b376c390e430d02ae76c2a1dfde4a95845"
+  },
+  "restored": {
+    "usage": 231649,
+    "quota": 613621231,
+    "overrideActive": false,
+    "usageBreakdown": [
+      {
+        "storageType": "file_systems",
+        "usage": 0
+      },
+      {
+        "storageType": "indexeddb",
+        "usage": 231649
+      },
+      {
+        "storageType": "cache_storage",
+        "usage": 0
+      },
+      {
+        "storageType": "service_workers",
+        "usage": 0
+      }
+    ]
+  },
+  "recovery": {
+    "complete": false,
+    "bytes": 352560,
+    "blobBytes": 352560,
+    "pending": 0,
+    "sha256": "584bf50bdfd98dc33fce9c51e92290b376c390e430d02ae76c2a1dfde4a95845"
+  },
+  "replayed": true,
+  "scope": "Native Chromium IndexedDB quota rejection under a CDP-imposed limit; generated audio; not a full physical disk",
+  "elapsedMs": 46267,
+  "cleanup": {
+    "stage": "complete",
+    "startedAt": "2026-11-29T19:07:56.681Z",
+    "timeoutMs": 30000,
+    "elapsedMs": 26
+  },
+  "reportSha256": "ce39f41593a6a5f838b5e949ebd3afebca65a8234354a83697c86d4518e4f151"
+}

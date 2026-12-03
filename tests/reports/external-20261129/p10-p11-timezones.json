@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-29T18:53:48.361Z",
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux"
+  },
+  "source": {
+    "commit": "7efec5f50156c9772cb6ab1d78caa6715052184d",
+    "dirty": true
+  },
+  "status": "passed",
+  "clock": "injected timestamps with real OS timezone rules",
+  "results": [
+    {
+      "zone": "UTC",
+      "checks": 29,
+      "calendarHours": [
+        24,
+        24
+      ],
+      "status": "passed"
+    },
+    {
+      "zone": "America/Montevideo",
+      "checks": 29,
+      "calendarHours": [
+        24,
+        24
+      ],
+      "status": "passed"
+    },
+    {
+      "zone": "Asia/Kathmandu",
+      "checks": 29,
+      "calendarHours": [
+        24,
+        24
+      ],
+      "status": "passed"
+    },
+    {
+      "zone": "America/New_York",
+      "checks": 1422,
+      "calendarHours": [
+        23,
+        25
+      ],
+      "status": "passed"
+    },
+    {
+      "zone": "Europe/Berlin",
+      "checks": 1422,
+      "calendarHours": [
+        23,
+        25
+      ],
+      "status": "passed"
+    },
+    {
+      "zone": "Australia/Lord_Howe",
+      "checks": 1452,
+      "calendarHours": [
+        24.5,
+        23.5
+      ],
+      "status": "passed"
+    }
+  ]
+}

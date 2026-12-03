@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-27T13:43:45.446Z",
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux"
+  },
+  "source": {
+    "commit": "7fe656ee45943680b526c6e73b9d8a36d97d85f0",
+    "dirty": true
+  },
+  "suite": "p01-p12-runtime-capabilities",
+  "engine": "chromium",
+  "seed": "17",
+  "status": "passed",
+  "physicalHardware": false,
+  "externalResources": "stubbed",
+  "startedAt": "2026-11-27T13:41:10.614Z",
+  "activeCase": null,
+  "pageErrors": [],
+  "matrices": {},
+  "artifacts": {},
+  "browserVersion": "141.0.7390.37",
+  "persistentProfile": false,
+  "capabilities": {
+    "media": {
+      "camera": {
+        "status": "NotFoundError",
+        "message": "Requested device not found"
+      },
+      "microphone": {
+        "status": "NotFoundError",
+        "message": "Requested device not found"
+      }
+    },
+    "deviceKinds": [],
+    "voices": [],
+    "translations": [
+      {
+        "source": "es",
+        "target": "en",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "es",
+        "target": "pt",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "es",
+        "target": "fr",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "es",
+        "target": "it",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "es",
+        "target": "de",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "en",
+        "target": "es",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "en",
+        "target": "pt",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "en",
+        "target": "fr",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "en",
+        "target": "it",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "en",
+        "target": "de",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "pt",
+        "target": "es",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "pt",
+        "target": "en",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "pt",
+        "target": "fr",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "pt",
+        "target": "it",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "pt",
+        "target": "de",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "fr",
+        "target": "es",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "fr",
+        "target": "en",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "fr",
+        "target": "pt",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "fr",
+        "target": "it",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "fr",
+        "target": "de",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "it",
+        "target": "es",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "it",
+        "target": "en",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "it",
+        "target": "pt",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "it",
+        "target": "fr",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "it",
+        "target": "de",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "de",
+        "target": "es",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "de",
+        "target": "en",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "de",
+        "target": "pt",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "de",
+        "target": "fr",
+        "availability": {
+          "status": "timeout"
+        }
+      },
+      {
+        "source": "de",
+        "target": "it",
+        "availability": {
+          "status": "timeout"
+        }
+      }
+    ],
+    "languageModel": "API absent",
+    "gpu": {
+      "adapterAvailable": false
+    }
+  },
+  "unavailableTranslation": {
+    "original": "La muestra conserva 17 gramos y no debe calentarse.",
+    "result": null,
+    "preserved": true,
+    "labelled": true,
+    "networkBlocked": true
+  },
+  "acceptance": {
+    "physicalDevices": "not available in this runtime",
+    "pronunciation": "not measured",
+    "translationQuality": "not measured"
+  },
+  "elapsedMs": 154831,
+  "cleanup": {
+    "stage": "complete",
+    "startedAt": "2026-11-27T13:43:45.408Z",
+    "timeoutMs": 30000,
+    "elapsedMs": 38
+  },
+  "reportSha256": "91ac5c3573e6b48f13de3e1e5cac838262b17d5e5a93fbf76fc39aea906f759d"
+}

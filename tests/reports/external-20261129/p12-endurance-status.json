@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "observedAt": "2026-12-03T16:57:42.507741+00:00",
+  "requestedSeconds": 7200,
+  "runURL": "https://github.com/valeveig15/Robotito/actions/runs/46297513559",
+  "headSha": "09950b6162e073498f82d86f947f27d01b43c35e",
+  "interruptedAttempt": {
+    "startedAt": "2026-11-27T13:29:48.997Z",
+    "lastCheckpointAt": "2026-11-27T13:48:22.998Z",
+    "elapsedSeconds": 1112.67143411,
+    "committedBytes": 13473058,
+    "complete": false,
+    "reason": "Workspace execution ended before the requested two real hours; no finalization or decode claimed."
+  },
+  "captureSourceSha256": {
+    "class-audio.js": "f101b928d94ceb23ca317cca8a8c8d3da7c88d8684b974d2c4cef95f3dc5d925",
+    "class-audio-journal.js": "9d4610b367629a86c41cd3c96ad5624f68261f603204c7ddf054eb30c2eb8dc6",
+    "tests/p12-class-endurance-browser.js": "0eee19c4d68531f79ace93631ca3145252ed5ab97514506fe16f2c30186360c5"
+  },
+  "completedAt": "2026-11-29T20:51:59.124Z",
+  "artifactId": 15329161515,
+  "artifactZipSha256": "45901304ab043240f75c52973931a3974195f004b73f13f5e5eaff3f04921330",
+  "evidence": "p12-endurance-ci.json",
+  "elapsedSeconds": 7200.186648578,
+  "decodedSeconds": 7200.1805,
+  "savedBytes": 87201767,
+  "savedAudioSha256": "65345e98bb0421c27c6f5fc40bca3519f289d042ef7d2e7a59121c8df54995ce",
+  "finalizeMs": 14819.948127999902,
+  "captureFilesUnchangedSinceRun": true
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-29T19:08:16.251Z",
+  "runtime": {
+    "node": "v24.22.3",
+    "platform": "linux"
+  },
+  "source": {
+    "commit": "cb54995776401608d4201822861a42afbe1a3ce2",
+    "dirty": true
+  },
+  "suite": "p12-renderer-crash",
+  "engine": "chromium",
+  "seed": "17",
+  "status": "passed",
+  "physicalHardware": false,
+  "externalResources": "stubbed",
+  "startedAt": "2026-11-29T19:07:56.934Z",
+  "activeCase": null,
+  "pageErrors": [],
+  "matrices": {},
+  "artifacts": {},
+  "browserVersion": "141.0.7390.37",
+  "persistentProfile": false,
+  "before": {
+    "id": "af7ace35-a9d3-4058-8666-b18286e27308",
+    "committedBytes": 37204,
+    "chunkCount": 2,
+    "leaseUntil": 1795979295927,
+    "recording": true,
+    "digest": {
+      "bytes": 37204,
+      "sha256": "cda6c3d62641594f49b8b7c122e473c4232bf8a6f5ee57b9eea315bc54eca9a1"
+    }
+  },
+  "rendererCrashObserved": true,
+  "after": {
+    "drafts": [
+      {
+        "id": "af7ace35-a9d3-4058-8666-b18286e27308",
+        "committedBytes": 37204,
+        "chunkCount": 2,
+        "leaseUntil": 1795979295927
+      }
+    ],
+    "completeRecordings": 0
+  },
+  "recovered": {
+    "complete": false,
+    "bytes": 37204,
+    "blobBytes": 37204,
+    "pending": 0,
+    "prefixSha256": "cda6c3d62641594f49b8b7c122e473c4232bf8a6f5ee57b9eea315bc54eca9a1"
+  },
+  "replayed": true,
+  "scope": "Native Chromium renderer crash via CDP; generated audio; no graceful pagehide, no physical power-loss claim",
+  "elapsedMs": 19317,
+  "cleanup": {
+    "stage": "complete",
+    "startedAt": "2026-11-29T19:08:16.224Z",
+    "timeoutMs": 30000,
+    "elapsedMs": 27
+  },
+  "reportSha256": "94f90e9ff97fc0f2f56de74639d79d72f1a7910d029bc2710d1cfc8e434c5bcf"
+}

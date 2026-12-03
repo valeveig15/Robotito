@@ -1,0 +1,2446 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-29T20:51:59.124Z",
+  "runtime": {
+    "node": "v22.23.5",
+    "platform": "linux"
+  },
+  "source": {
+    "commit": "fef519f7496b974ac20b490376376ff88933f19f",
+    "dirty": false
+  },
+  "suite": "p12-class-endurance",
+  "engine": "chromium",
+  "seed": "17",
+  "status": "passed",
+  "physicalHardware": false,
+  "externalResources": "stubbed",
+  "startedAt": "2026-11-29T18:51:20.962Z",
+  "activeCase": null,
+  "pageErrors": [],
+  "matrices": {},
+  "artifacts": {},
+  "browserVersion": "141.0.7390.37",
+  "persistentProfile": false,
+  "requestedSeconds": 7200,
+  "clock": "real wall clock; no clock acceleration",
+  "input": "Web Audio oscillator, synthetic consenting visitor",
+  "samples": [
+    {
+      "recording": true,
+      "audioClock": 30.18013605442177,
+      "chunks": 19,
+      "committedBytes": 355464,
+      "storageUsage": 228978,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 30.069032063,
+      "jsHeapUsedBytes": 6096736
+    },
+    {
+      "recording": true,
+      "audioClock": 60.261587301587305,
+      "chunks": 39,
+      "committedBytes": 726770,
+      "storageUsage": 477210,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 60.151112325,
+      "jsHeapUsedBytes": 5463464
+    },
+    {
+      "recording": true,
+      "audioClock": 90.33142857142857,
+      "chunks": 58,
+      "committedBytes": 1080651,
+      "storageUsage": 748349,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 90.217704795,
+      "jsHeapUsedBytes": 5682080
+    },
+    {
+      "recording": true,
+      "audioClock": 120.40126984126984,
+      "chunks": 78,
+      "committedBytes": 1453429,
+      "storageUsage": 1753916,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 120.293321371,
+      "jsHeapUsedBytes": 6361776
+    },
+    {
+      "recording": true,
+      "audioClock": 150.49142857142857,
+      "chunks": 97,
+      "committedBytes": 1805119,
+      "storageUsage": 1795804,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 150.376095569,
+      "jsHeapUsedBytes": 5434632
+    },
+    {
+      "recording": true,
+      "audioClock": 180.56126984126985,
+      "chunks": 117,
+      "committedBytes": 2177897,
+      "storageUsage": 1443296,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 180.444275823,
+      "jsHeapUsedBytes": 5446296
+    },
+    {
+      "recording": true,
+      "audioClock": 210.63111111111112,
+      "chunks": 136,
+      "committedBytes": 2531782,
+      "storageUsage": 1871805,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 210.518972966,
+      "jsHeapUsedBytes": 5440112
+    },
+    {
+      "recording": true,
+      "audioClock": 240.71256235827664,
+      "chunks": 156,
+      "committedBytes": 2905286,
+      "storageUsage": 2202628,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 240.596107253,
+      "jsHeapUsedBytes": 5436584
+    },
+    {
+      "recording": true,
+      "audioClock": 270.7824036281179,
+      "chunks": 176,
+      "committedBytes": 3275886,
+      "storageUsage": 2162872,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 270.665905999,
+      "jsHeapUsedBytes": 5469348
+    },
+    {
+      "recording": true,
+      "audioClock": 300.85224489795917,
+      "chunks": 195,
+      "committedBytes": 3626124,
+      "storageUsage": 3870228,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 300.73747831,
+      "jsHeapUsedBytes": 5475256
+    },
+    {
+      "recording": true,
+      "audioClock": 330.92208616780044,
+      "chunks": 215,
+      "committedBytes": 3998902,
+      "storageUsage": 2519751,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 330.804528586,
+      "jsHeapUsedBytes": 5672968
+    },
+    {
+      "recording": true,
+      "audioClock": 360.9919274376417,
+      "chunks": 234,
+      "committedBytes": 4352787,
+      "storageUsage": 3059693,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 360.871682592,
+      "jsHeapUsedBytes": 5569408
+    },
+    {
+      "recording": true,
+      "audioClock": 391.061768707483,
+      "chunks": 254,
+      "committedBytes": 4722644,
+      "storageUsage": 3087421,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 390.948519163,
+      "jsHeapUsedBytes": 5671816
+    },
+    {
+      "recording": true,
+      "audioClock": 421.1316099773243,
+      "chunks": 274,
+      "committedBytes": 5092518,
+      "storageUsage": 3673429,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 421.022552234,
+      "jsHeapUsedBytes": 5612912
+    },
+    {
+      "recording": true,
+      "audioClock": 451.21015873015875,
+      "chunks": 293,
+      "committedBytes": 5444951,
+      "storageUsage": 3579193,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 451.09836293,
+      "jsHeapUsedBytes": 5716364
+    },
+    {
+      "recording": true,
+      "audioClock": 481.29160997732424,
+      "chunks": 313,
+      "committedBytes": 5814808,
+      "storageUsage": 5542249,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 481.178808051,
+      "jsHeapUsedBytes": 5678316
+    },
+    {
+      "recording": true,
+      "audioClock": 511.3701587301587,
+      "chunks": 333,
+      "committedBytes": 6187586,
+      "storageUsage": 4438523,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 511.260127925,
+      "jsHeapUsedBytes": 5777800
+    },
+    {
+      "recording": true,
+      "audioClock": 541.4603174603175,
+      "chunks": 352,
+      "committedBytes": 6542197,
+      "storageUsage": 6484871,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 541.350785426,
+      "jsHeapUsedBytes": 5806256
+    },
+    {
+      "recording": true,
+      "audioClock": 571.5301587301587,
+      "chunks": 372,
+      "committedBytes": 6912797,
+      "storageUsage": 4660567,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 571.424223544,
+      "jsHeapUsedBytes": 5577108
+    },
+    {
+      "recording": true,
+      "audioClock": 601.6203174603174,
+      "chunks": 392,
+      "committedBytes": 7282654,
+      "storageUsage": 5655124,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 601.503329252,
+      "jsHeapUsedBytes": 5313808
+    },
+    {
+      "recording": true,
+      "audioClock": 631.6901587301587,
+      "chunks": 411,
+      "committedBytes": 7632183,
+      "storageUsage": 6366736,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 631.581438749,
+      "jsHeapUsedBytes": 5240212
+    },
+    {
+      "recording": true,
+      "audioClock": 661.7803174603174,
+      "chunks": 431,
+      "committedBytes": 8004235,
+      "storageUsage": 5246699,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 661.670311264,
+      "jsHeapUsedBytes": 5273868
+    },
+    {
+      "recording": true,
+      "audioClock": 691.861768707483,
+      "chunks": 451,
+      "committedBytes": 8374818,
+      "storageUsage": 7259330,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 691.745910733,
+      "jsHeapUsedBytes": 5920084
+    },
+    {
+      "recording": true,
+      "audioClock": 721.9519274376418,
+      "chunks": 470,
+      "committedBytes": 8727977,
+      "storageUsage": 7066539,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 721.83816908,
+      "jsHeapUsedBytes": 5247800
+    },
+    {
+      "recording": true,
+      "audioClock": 752.0420861678004,
+      "chunks": 490,
+      "committedBytes": 9097851,
+      "storageUsage": 10265845,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 751.924564867,
+      "jsHeapUsedBytes": 5354588
+    },
+    {
+      "recording": true,
+      "audioClock": 782.1293424036281,
+      "chunks": 510,
+      "committedBytes": 9468434,
+      "storageUsage": 8137744,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 782.018696642,
+      "jsHeapUsedBytes": 6037396
+    },
+    {
+      "recording": true,
+      "audioClock": 812.222403628118,
+      "chunks": 529,
+      "committedBytes": 9820867,
+      "storageUsage": 6555631,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 812.105868835,
+      "jsHeapUsedBytes": 5406444
+    },
+    {
+      "recording": true,
+      "audioClock": 842.3009523809524,
+      "chunks": 549,
+      "committedBytes": 10193645,
+      "storageUsage": 6904792,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 842.191761395,
+      "jsHeapUsedBytes": 5301152
+    },
+    {
+      "recording": true,
+      "audioClock": 872.3824036281179,
+      "chunks": 568,
+      "committedBytes": 10546078,
+      "storageUsage": 7633197,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 872.271634643,
+      "jsHeapUsedBytes": 6544848
+    },
+    {
+      "recording": true,
+      "audioClock": 902.4725623582766,
+      "chunks": 588,
+      "committedBytes": 10917387,
+      "storageUsage": 7668244,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 902.355983646,
+      "jsHeapUsedBytes": 5642072
+    },
+    {
+      "recording": true,
+      "audioClock": 932.5511111111111,
+      "chunks": 608,
+      "committedBytes": 11288713,
+      "storageUsage": 10540899,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 932.443408748,
+      "jsHeapUsedBytes": 6260260
+    },
+    {
+      "recording": true,
+      "audioClock": 962.6325623582767,
+      "chunks": 627,
+      "committedBytes": 11641146,
+      "storageUsage": 7869705,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 962.519458618,
+      "jsHeapUsedBytes": 5589156
+    },
+    {
+      "recording": true,
+      "audioClock": 992.7227210884354,
+      "chunks": 647,
+      "committedBytes": 12011746,
+      "storageUsage": 9104470,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 992.615323643,
+      "jsHeapUsedBytes": 5707116
+    },
+    {
+      "recording": true,
+      "audioClock": 1022.8128798185941,
+      "chunks": 667,
+      "committedBytes": 12383055,
+      "storageUsage": 8203827,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1022.690262127,
+      "jsHeapUsedBytes": 6266892
+    },
+    {
+      "recording": true,
+      "audioClock": 1052.8914285714286,
+      "chunks": 686,
+      "committedBytes": 12737666,
+      "storageUsage": 12082355,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1052.775956229,
+      "jsHeapUsedBytes": 5782124
+    },
+    {
+      "recording": true,
+      "audioClock": 1082.9815873015873,
+      "chunks": 706,
+      "committedBytes": 13108266,
+      "storageUsage": 10752544,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1082.871131975,
+      "jsHeapUsedBytes": 5839040
+    },
+    {
+      "recording": true,
+      "audioClock": 1113.071746031746,
+      "chunks": 725,
+      "committedBytes": 13462151,
+      "storageUsage": 9545009,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1112.956382658,
+      "jsHeapUsedBytes": 5881080
+    },
+    {
+      "recording": true,
+      "audioClock": 1143.1619047619047,
+      "chunks": 745,
+      "committedBytes": 13832734,
+      "storageUsage": 9628969,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1143.052053826,
+      "jsHeapUsedBytes": 6351924
+    },
+    {
+      "recording": true,
+      "audioClock": 1173.2607709750566,
+      "chunks": 765,
+      "committedBytes": 14201156,
+      "storageUsage": 9478999,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1173.148756161,
+      "jsHeapUsedBytes": 6496336
+    },
+    {
+      "recording": true,
+      "audioClock": 1203.3422222222223,
+      "chunks": 784,
+      "committedBytes": 14554315,
+      "storageUsage": 9859555,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1203.227144846,
+      "jsHeapUsedBytes": 6540188
+    },
+    {
+      "recording": true,
+      "audioClock": 1233.432380952381,
+      "chunks": 804,
+      "committedBytes": 14925624,
+      "storageUsage": 12408614,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1233.317689329,
+      "jsHeapUsedBytes": 6504688
+    },
+    {
+      "recording": true,
+      "audioClock": 1263.5109297052154,
+      "chunks": 824,
+      "committedBytes": 15294772,
+      "storageUsage": 10135483,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1263.401048401,
+      "jsHeapUsedBytes": 6630560
+    },
+    {
+      "recording": true,
+      "audioClock": 1293.6126984126984,
+      "chunks": 843,
+      "committedBytes": 15647931,
+      "storageUsage": 15442576,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1293.499631366,
+      "jsHeapUsedBytes": 6572212
+    },
+    {
+      "recording": true,
+      "audioClock": 1323.7115646258503,
+      "chunks": 863,
+      "committedBytes": 16019983,
+      "storageUsage": 15260845,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1323.602837037,
+      "jsHeapUsedBytes": 6697844
+    },
+    {
+      "recording": true,
+      "audioClock": 1353.8104308390023,
+      "chunks": 883,
+      "committedBytes": 16393470,
+      "storageUsage": 13130007,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1353.69662158,
+      "jsHeapUsedBytes": 6690476
+    },
+    {
+      "recording": true,
+      "audioClock": 1383.9121995464852,
+      "chunks": 902,
+      "committedBytes": 16745177,
+      "storageUsage": 16400920,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1383.799328598,
+      "jsHeapUsedBytes": 6786640
+    },
+    {
+      "recording": true,
+      "audioClock": 1414.0110657596372,
+      "chunks": 922,
+      "committedBytes": 17117229,
+      "storageUsage": 14448710,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1413.894907477,
+      "jsHeapUsedBytes": 5627252
+    },
+    {
+      "recording": true,
+      "audioClock": 1444.1215419501134,
+      "chunks": 942,
+      "committedBytes": 17486360,
+      "storageUsage": 14966996,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1444.014903121,
+      "jsHeapUsedBytes": 7043208
+    },
+    {
+      "recording": true,
+      "audioClock": 1474.2320181405896,
+      "chunks": 961,
+      "committedBytes": 17840245,
+      "storageUsage": 13773755,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1474.111363799,
+      "jsHeapUsedBytes": 7115084
+    },
+    {
+      "recording": true,
+      "audioClock": 1504.3308843537416,
+      "chunks": 981,
+      "committedBytes": 18211571,
+      "storageUsage": 16886491,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1504.218573829,
+      "jsHeapUsedBytes": 7049812
+    },
+    {
+      "recording": true,
+      "audioClock": 1534.4413605442178,
+      "chunks": 1000,
+      "committedBytes": 18565456,
+      "storageUsage": 17594730,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1534.331063324,
+      "jsHeapUsedBytes": 7186176
+    },
+    {
+      "recording": true,
+      "audioClock": 1564.5518367346938,
+      "chunks": 1020,
+      "committedBytes": 18937508,
+      "storageUsage": 19699849,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1564.443574182,
+      "jsHeapUsedBytes": 7129076
+    },
+    {
+      "recording": true,
+      "audioClock": 1594.66231292517,
+      "chunks": 1040,
+      "committedBytes": 19310269,
+      "storageUsage": 15625703,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1594.551404774,
+      "jsHeapUsedBytes": 5821232
+    },
+    {
+      "recording": true,
+      "audioClock": 1624.7814965986395,
+      "chunks": 1059,
+      "committedBytes": 19662702,
+      "storageUsage": 16942550,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1624.661959133,
+      "jsHeapUsedBytes": 5787928
+    },
+    {
+      "recording": true,
+      "audioClock": 1654.900680272109,
+      "chunks": 1079,
+      "committedBytes": 20033302,
+      "storageUsage": 20050008,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1654.797202904,
+      "jsHeapUsedBytes": 5818080
+    },
+    {
+      "recording": true,
+      "audioClock": 1685.05179138322,
+      "chunks": 1099,
+      "committedBytes": 20403885,
+      "storageUsage": 21023919,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1684.945829117,
+      "jsHeapUsedBytes": 4987452
+    },
+    {
+      "recording": true,
+      "audioClock": 1715.1825850340135,
+      "chunks": 1118,
+      "committedBytes": 20757044,
+      "storageUsage": 22116608,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1715.067623309,
+      "jsHeapUsedBytes": 7154112
+    },
+    {
+      "recording": true,
+      "audioClock": 1745.2814512471655,
+      "chunks": 1138,
+      "committedBytes": 21130548,
+      "storageUsage": 16756086,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1745.178283499,
+      "jsHeapUsedBytes": 4987368
+    },
+    {
+      "recording": true,
+      "audioClock": 1775.4122448979592,
+      "chunks": 1157,
+      "committedBytes": 21484433,
+      "storageUsage": 21753970,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1775.303037952,
+      "jsHeapUsedBytes": 5897204
+    },
+    {
+      "recording": true,
+      "audioClock": 1805.5314285714285,
+      "chunks": 1177,
+      "committedBytes": 21854290,
+      "storageUsage": 21356476,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1805.420316223,
+      "jsHeapUsedBytes": 5964212
+    },
+    {
+      "recording": true,
+      "audioClock": 1835.650612244898,
+      "chunks": 1197,
+      "committedBytes": 22227794,
+      "storageUsage": 21382754,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1835.544182052,
+      "jsHeapUsedBytes": 5900824
+    },
+    {
+      "recording": true,
+      "audioClock": 1865.7726984126984,
+      "chunks": 1216,
+      "committedBytes": 22583857,
+      "storageUsage": 19484902,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1865.659794542,
+      "jsHeapUsedBytes": 6023888
+    },
+    {
+      "recording": true,
+      "audioClock": 1895.8918820861677,
+      "chunks": 1236,
+      "committedBytes": 22954457,
+      "storageUsage": 23758931,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1895.778735044,
+      "jsHeapUsedBytes": 5985736
+    },
+    {
+      "recording": true,
+      "audioClock": 1926.002358276644,
+      "chunks": 1255,
+      "committedBytes": 23305438,
+      "storageUsage": 21204534,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1925.88857745,
+      "jsHeapUsedBytes": 6132744
+    },
+    {
+      "recording": true,
+      "audioClock": 1956.1215419501134,
+      "chunks": 1275,
+      "committedBytes": 23676747,
+      "storageUsage": 20272581,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1956.010641657,
+      "jsHeapUsedBytes": 6135668
+    },
+    {
+      "recording": true,
+      "audioClock": 1986.2407256235829,
+      "chunks": 1295,
+      "committedBytes": 24047347,
+      "storageUsage": 23337047,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 1986.127183626,
+      "jsHeapUsedBytes": 6162044
+    },
+    {
+      "recording": true,
+      "audioClock": 2016.3628117913831,
+      "chunks": 1314,
+      "committedBytes": 24399780,
+      "storageUsage": 25974535,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2016.26178498,
+      "jsHeapUsedBytes": 6224804
+    },
+    {
+      "recording": true,
+      "audioClock": 2046.4819954648526,
+      "chunks": 1334,
+      "committedBytes": 24770363,
+      "storageUsage": 19957621,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2046.367200172,
+      "jsHeapUsedBytes": 6089596
+    },
+    {
+      "recording": true,
+      "audioClock": 2076.5924716553286,
+      "chunks": 1354,
+      "committedBytes": 25140237,
+      "storageUsage": 20095185,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2076.470873594,
+      "jsHeapUsedBytes": 6312240
+    },
+    {
+      "recording": true,
+      "audioClock": 2106.700045351474,
+      "chunks": 1374,
+      "committedBytes": 25511563,
+      "storageUsage": 22762653,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2106.586136406,
+      "jsHeapUsedBytes": 6168264
+    },
+    {
+      "recording": true,
+      "audioClock": 2136.81052154195,
+      "chunks": 1393,
+      "committedBytes": 25864722,
+      "storageUsage": 21492582,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2136.698779585,
+      "jsHeapUsedBytes": 6353496
+    },
+    {
+      "recording": true,
+      "audioClock": 2166.9209977324263,
+      "chunks": 1413,
+      "committedBytes": 26236031,
+      "storageUsage": 23438841,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2166.805653035,
+      "jsHeapUsedBytes": 6237860
+    },
+    {
+      "recording": true,
+      "audioClock": 2197.0401814058955,
+      "chunks": 1432,
+      "committedBytes": 26589190,
+      "storageUsage": 27138165,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2196.941685849,
+      "jsHeapUsedBytes": 4991308
+    },
+    {
+      "recording": true,
+      "audioClock": 2227.162267573696,
+      "chunks": 1452,
+      "committedBytes": 26961242,
+      "storageUsage": 21134533,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2227.045220521,
+      "jsHeapUsedBytes": 6355552
+    },
+    {
+      "recording": true,
+      "audioClock": 2257.2901587301585,
+      "chunks": 1472,
+      "committedBytes": 27331825,
+      "storageUsage": 26101767,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2257.181736771,
+      "jsHeapUsedBytes": 6466036
+    },
+    {
+      "recording": true,
+      "audioClock": 2287.4209523809523,
+      "chunks": 1491,
+      "committedBytes": 27685710,
+      "storageUsage": 28342404,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2287.31399459,
+      "jsHeapUsedBytes": 6495100
+    },
+    {
+      "recording": true,
+      "audioClock": 2317.551746031746,
+      "chunks": 1511,
+      "committedBytes": 28059940,
+      "storageUsage": 23053475,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2317.438142666,
+      "jsHeapUsedBytes": 6396860
+    },
+    {
+      "recording": true,
+      "audioClock": 2347.6825396825398,
+      "chunks": 1530,
+      "committedBytes": 28414551,
+      "storageUsage": 31152400,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2347.578680403,
+      "jsHeapUsedBytes": 6547648
+    },
+    {
+      "recording": true,
+      "audioClock": 2377.8220408163265,
+      "chunks": 1550,
+      "committedBytes": 28786603,
+      "storageUsage": 31132606,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2377.707397582,
+      "jsHeapUsedBytes": 6943060
+    },
+    {
+      "recording": true,
+      "audioClock": 2407.9615419501133,
+      "chunks": 1570,
+      "committedBytes": 29157912,
+      "storageUsage": 30360047,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2407.85228746,
+      "jsHeapUsedBytes": 6641680
+    },
+    {
+      "recording": true,
+      "audioClock": 2438.092335600907,
+      "chunks": 1589,
+      "committedBytes": 29510345,
+      "storageUsage": 24975585,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2437.972675141,
+      "jsHeapUsedBytes": 6622684
+    },
+    {
+      "recording": true,
+      "audioClock": 2468.2028117913833,
+      "chunks": 1609,
+      "committedBytes": 29880945,
+      "storageUsage": 23366626,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2468.084820124,
+      "jsHeapUsedBytes": 6692104
+    },
+    {
+      "recording": true,
+      "audioClock": 2498.330702947846,
+      "chunks": 1629,
+      "committedBytes": 30252271,
+      "storageUsage": 30198142,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2498.222999007,
+      "jsHeapUsedBytes": 6692568
+    },
+    {
+      "recording": true,
+      "audioClock": 2528.481814058957,
+      "chunks": 1648,
+      "committedBytes": 30605413,
+      "storageUsage": 31812998,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2528.370252083,
+      "jsHeapUsedBytes": 6793300
+    },
+    {
+      "recording": true,
+      "audioClock": 2558.6213151927436,
+      "chunks": 1668,
+      "committedBytes": 30975287,
+      "storageUsage": 32298929,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2558.513460329,
+      "jsHeapUsedBytes": 6799840
+    },
+    {
+      "recording": true,
+      "audioClock": 2588.7608163265304,
+      "chunks": 1688,
+      "committedBytes": 31348791,
+      "storageUsage": 30918963,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2588.650999822,
+      "jsHeapUsedBytes": 6842276
+    },
+    {
+      "recording": true,
+      "audioClock": 2618.891609977324,
+      "chunks": 1707,
+      "committedBytes": 31701224,
+      "storageUsage": 27379755,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2618.782342908,
+      "jsHeapUsedBytes": 6836608
+    },
+    {
+      "recording": true,
+      "audioClock": 2649.0514285714285,
+      "chunks": 1727,
+      "committedBytes": 32071807,
+      "storageUsage": 34577702,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2648.944798184,
+      "jsHeapUsedBytes": 7440560
+    },
+    {
+      "recording": true,
+      "audioClock": 2679.1909297052152,
+      "chunks": 1747,
+      "committedBytes": 32441681,
+      "storageUsage": 36402442,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2679.084498725,
+      "jsHeapUsedBytes": 7592936
+    },
+    {
+      "recording": true,
+      "audioClock": 2709.3420408163265,
+      "chunks": 1766,
+      "committedBytes": 32794114,
+      "storageUsage": 33448741,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2709.231340324,
+      "jsHeapUsedBytes": 7615968
+    },
+    {
+      "recording": true,
+      "audioClock": 2739.490249433107,
+      "chunks": 1786,
+      "committedBytes": 33165423,
+      "storageUsage": 34491132,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2739.388156456,
+      "jsHeapUsedBytes": 7694952
+    },
+    {
+      "recording": true,
+      "audioClock": 2769.650068027211,
+      "chunks": 1806,
+      "committedBytes": 33536023,
+      "storageUsage": 33356145,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2769.546082541,
+      "jsHeapUsedBytes": 6843244
+    },
+    {
+      "recording": true,
+      "audioClock": 2799.7808616780044,
+      "chunks": 1825,
+      "committedBytes": 33890634,
+      "storageUsage": 29540233,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2799.678691524,
+      "jsHeapUsedBytes": 7074488
+    },
+    {
+      "recording": true,
+      "audioClock": 2829.9319727891157,
+      "chunks": 1845,
+      "committedBytes": 34262686,
+      "storageUsage": 35056170,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2829.816336731,
+      "jsHeapUsedBytes": 7735212
+    },
+    {
+      "recording": true,
+      "audioClock": 2860.0714739229024,
+      "chunks": 1865,
+      "committedBytes": 34632543,
+      "storageUsage": 34963655,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2859.966353063,
+      "jsHeapUsedBytes": 6917136
+    },
+    {
+      "recording": true,
+      "audioClock": 2890.210975056689,
+      "chunks": 1884,
+      "committedBytes": 34986428,
+      "storageUsage": 34536539,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2890.102008537,
+      "jsHeapUsedBytes": 7784664
+    },
+    {
+      "recording": true,
+      "audioClock": 2920.350476190476,
+      "chunks": 1904,
+      "committedBytes": 35359206,
+      "storageUsage": 35912151,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2920.243090902,
+      "jsHeapUsedBytes": 6961832
+    },
+    {
+      "recording": true,
+      "audioClock": 2950.4928798185942,
+      "chunks": 1924,
+      "committedBytes": 35729080,
+      "storageUsage": 32438054,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2950.378056957,
+      "jsHeapUsedBytes": 6558392
+    },
+    {
+      "recording": true,
+      "audioClock": 2980.6526984126986,
+      "chunks": 1943,
+      "committedBytes": 36083674,
+      "storageUsage": 36285063,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 2980.547164269,
+      "jsHeapUsedBytes": 7772252
+    },
+    {
+      "recording": true,
+      "audioClock": 3010.812517006803,
+      "chunks": 1963,
+      "committedBytes": 36457904,
+      "storageUsage": 39290759,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3010.709218421,
+      "jsHeapUsedBytes": 6371284
+    },
+    {
+      "recording": true,
+      "audioClock": 3040.9607256235827,
+      "chunks": 1982,
+      "committedBytes": 36811789,
+      "storageUsage": 24518916,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3040.84274436,
+      "jsHeapUsedBytes": 6787652
+    },
+    {
+      "recording": true,
+      "audioClock": 3071.071201814059,
+      "chunks": 2002,
+      "committedBytes": 37183841,
+      "storageUsage": 24986613,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3070.963702595,
+      "jsHeapUsedBytes": 6429708
+    },
+    {
+      "recording": true,
+      "audioClock": 3101.2019954648526,
+      "chunks": 2022,
+      "committedBytes": 37555893,
+      "storageUsage": 25432569,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3101.085044751,
+      "jsHeapUsedBytes": 6445524
+    },
+    {
+      "recording": true,
+      "audioClock": 3131.312471655329,
+      "chunks": 2041,
+      "committedBytes": 37908309,
+      "storageUsage": 25814641,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3131.202181505,
+      "jsHeapUsedBytes": 7043984
+    },
+    {
+      "recording": true,
+      "audioClock": 3161.4519727891156,
+      "chunks": 2061,
+      "committedBytes": 38279635,
+      "storageUsage": 26246228,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3161.335808704,
+      "jsHeapUsedBytes": 7925480
+    },
+    {
+      "recording": true,
+      "audioClock": 3191.571156462585,
+      "chunks": 2080,
+      "committedBytes": 38632794,
+      "storageUsage": 26675625,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3191.459341566,
+      "jsHeapUsedBytes": 6870536
+    },
+    {
+      "recording": true,
+      "audioClock": 3221.6903401360546,
+      "chunks": 2100,
+      "committedBytes": 39002651,
+      "storageUsage": 27120186,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3221.576060336,
+      "jsHeapUsedBytes": 6565108
+    },
+    {
+      "recording": true,
+      "audioClock": 3251.812426303855,
+      "chunks": 2120,
+      "committedBytes": 39373977,
+      "storageUsage": 27557700,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3251.700246011,
+      "jsHeapUsedBytes": 6626016
+    },
+    {
+      "recording": true,
+      "audioClock": 3281.9519274376416,
+      "chunks": 2139,
+      "committedBytes": 39727139,
+      "storageUsage": 27964797,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3281.84480512,
+      "jsHeapUsedBytes": 7795228
+    },
+    {
+      "recording": true,
+      "audioClock": 3312.0914285714284,
+      "chunks": 2159,
+      "committedBytes": 40099188,
+      "storageUsage": 28431208,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3311.982884263,
+      "jsHeapUsedBytes": 6521296
+    },
+    {
+      "recording": true,
+      "audioClock": 3342.222222222222,
+      "chunks": 2179,
+      "committedBytes": 40469045,
+      "storageUsage": 28865662,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3342.110370447,
+      "jsHeapUsedBytes": 7176460
+    },
+    {
+      "recording": true,
+      "audioClock": 3372.350113378685,
+      "chunks": 2198,
+      "committedBytes": 40822204,
+      "storageUsage": 29300992,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3372.240196915,
+      "jsHeapUsedBytes": 6655240
+    },
+    {
+      "recording": true,
+      "audioClock": 3402.472199546485,
+      "chunks": 2218,
+      "committedBytes": 41193530,
+      "storageUsage": 29752304,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3402.357395477,
+      "jsHeapUsedBytes": 6812844
+    },
+    {
+      "recording": true,
+      "audioClock": 3432.600090702948,
+      "chunks": 2238,
+      "committedBytes": 41563404,
+      "storageUsage": 30185485,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3432.490764823,
+      "jsHeapUsedBytes": 6009792
+    },
+    {
+      "recording": true,
+      "audioClock": 3462.7512018140587,
+      "chunks": 2258,
+      "committedBytes": 41933987,
+      "storageUsage": 30606836,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3462.645811599,
+      "jsHeapUsedBytes": 6681848
+    },
+    {
+      "recording": true,
+      "audioClock": 3492.90231292517,
+      "chunks": 2277,
+      "committedBytes": 42285694,
+      "storageUsage": 31027475,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3492.782927376,
+      "jsHeapUsedBytes": 7339832
+    },
+    {
+      "recording": true,
+      "audioClock": 3523.0214965986393,
+      "chunks": 2297,
+      "committedBytes": 42657020,
+      "storageUsage": 31470747,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3522.911978753,
+      "jsHeapUsedBytes": 6858400
+    },
+    {
+      "recording": true,
+      "audioClock": 3553.1726077097505,
+      "chunks": 2317,
+      "committedBytes": 43027603,
+      "storageUsage": 31902736,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3553.051496167,
+      "jsHeapUsedBytes": 6969680
+    },
+    {
+      "recording": true,
+      "audioClock": 3583.3121088435373,
+      "chunks": 2336,
+      "committedBytes": 43380762,
+      "storageUsage": 32382692,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3583.200130193,
+      "jsHeapUsedBytes": 6008904
+    },
+    {
+      "recording": true,
+      "audioClock": 3613.4719274376416,
+      "chunks": 2356,
+      "committedBytes": 43752814,
+      "storageUsage": 32836176,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3613.356585324,
+      "jsHeapUsedBytes": 6737580
+    },
+    {
+      "recording": true,
+      "audioClock": 3643.6027210884354,
+      "chunks": 2375,
+      "committedBytes": 44108877,
+      "storageUsage": 33231731,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3643.495340359,
+      "jsHeapUsedBytes": 7432724
+    },
+    {
+      "recording": true,
+      "audioClock": 3673.7509297052156,
+      "chunks": 2395,
+      "committedBytes": 44482381,
+      "storageUsage": 33668990,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3673.633504205,
+      "jsHeapUsedBytes": 7061968
+    },
+    {
+      "recording": true,
+      "audioClock": 3703.881723356009,
+      "chunks": 2415,
+      "committedBytes": 44852964,
+      "storageUsage": 34084333,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3703.768400751,
+      "jsHeapUsedBytes": 7057132
+    },
+    {
+      "recording": true,
+      "audioClock": 3734.0125170068027,
+      "chunks": 2434,
+      "committedBytes": 45203219,
+      "storageUsage": 34501380,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3733.900329859,
+      "jsHeapUsedBytes": 5041936
+    },
+    {
+      "recording": true,
+      "audioClock": 3764.172335600907,
+      "chunks": 2454,
+      "committedBytes": 45574545,
+      "storageUsage": 34936960,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3764.056910855,
+      "jsHeapUsedBytes": 6836316
+    },
+    {
+      "recording": true,
+      "audioClock": 3794.3205442176873,
+      "chunks": 2474,
+      "committedBytes": 45945854,
+      "storageUsage": 35360753,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3794.201981713,
+      "jsHeapUsedBytes": 7994280
+    },
+    {
+      "recording": true,
+      "audioClock": 3824.460045351474,
+      "chunks": 2493,
+      "committedBytes": 46299013,
+      "storageUsage": 35764836,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3824.34532533,
+      "jsHeapUsedBytes": 7169672
+    },
+    {
+      "recording": true,
+      "audioClock": 3854.611156462585,
+      "chunks": 2513,
+      "committedBytes": 46669613,
+      "storageUsage": 36195519,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3854.49992342,
+      "jsHeapUsedBytes": 8078484
+    },
+    {
+      "recording": true,
+      "audioClock": 3884.762267573696,
+      "chunks": 2533,
+      "committedBytes": 47043117,
+      "storageUsage": 36638029,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3884.648649526,
+      "jsHeapUsedBytes": 7459776
+    },
+    {
+      "recording": true,
+      "audioClock": 3914.901768707483,
+      "chunks": 2552,
+      "committedBytes": 47396259,
+      "storageUsage": 37016861,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3914.785352167,
+      "jsHeapUsedBytes": 7172132
+    },
+    {
+      "recording": true,
+      "audioClock": 3945.052879818594,
+      "chunks": 2572,
+      "committedBytes": 47766859,
+      "storageUsage": 37453810,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3944.933269415,
+      "jsHeapUsedBytes": 8112204
+    },
+    {
+      "recording": true,
+      "audioClock": 3975.1807709750565,
+      "chunks": 2592,
+      "committedBytes": 48138185,
+      "storageUsage": 37900861,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 3975.065442488,
+      "jsHeapUsedBytes": 7226504
+    },
+    {
+      "recording": true,
+      "audioClock": 4005.3202721088437,
+      "chunks": 2611,
+      "committedBytes": 48489875,
+      "storageUsage": 38291488,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4005.211643588,
+      "jsHeapUsedBytes": 7335872
+    },
+    {
+      "recording": true,
+      "audioClock": 4035.480090702948,
+      "chunks": 2631,
+      "committedBytes": 48859749,
+      "storageUsage": 38736642,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4035.370265451,
+      "jsHeapUsedBytes": 7349468
+    },
+    {
+      "recording": true,
+      "audioClock": 4065.6428117913833,
+      "chunks": 2651,
+      "committedBytes": 49231075,
+      "storageUsage": 39204165,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4065.53236182,
+      "jsHeapUsedBytes": 8222784
+    },
+    {
+      "recording": true,
+      "audioClock": 4095.8026303854876,
+      "chunks": 2670,
+      "committedBytes": 49585686,
+      "storageUsage": 39626618,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4095.694161902,
+      "jsHeapUsedBytes": 7169796
+    },
+    {
+      "recording": true,
+      "audioClock": 4125.9508390022675,
+      "chunks": 2690,
+      "committedBytes": 49956995,
+      "storageUsage": 40051973,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4125.836571803,
+      "jsHeapUsedBytes": 7498020
+    },
+    {
+      "recording": true,
+      "audioClock": 4156.122267573696,
+      "chunks": 2710,
+      "committedBytes": 50329047,
+      "storageUsage": 40490343,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4156.014691324,
+      "jsHeapUsedBytes": 6805724
+    },
+    {
+      "recording": true,
+      "audioClock": 4186.2820861678,
+      "chunks": 2729,
+      "committedBytes": 50680754,
+      "storageUsage": 40910080,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4186.163524408,
+      "jsHeapUsedBytes": 8253524
+    },
+    {
+      "recording": true,
+      "audioClock": 4216.421587301587,
+      "chunks": 2749,
+      "committedBytes": 51052806,
+      "storageUsage": 41343665,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4216.315391258,
+      "jsHeapUsedBytes": 7288316
+    },
+    {
+      "recording": true,
+      "audioClock": 4246.590113378685,
+      "chunks": 2769,
+      "committedBytes": 51424115,
+      "storageUsage": 41745035,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4246.480668052,
+      "jsHeapUsedBytes": 7419836
+    },
+    {
+      "recording": true,
+      "audioClock": 4276.7325170068025,
+      "chunks": 2788,
+      "committedBytes": 51776548,
+      "storageUsage": 42185615,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4276.61741937,
+      "jsHeapUsedBytes": 7573692
+    },
+    {
+      "recording": true,
+      "audioClock": 4306.87201814059,
+      "chunks": 2808,
+      "committedBytes": 52147148,
+      "storageUsage": 42628896,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4306.764082141,
+      "jsHeapUsedBytes": 7597948
+    },
+    {
+      "recording": true,
+      "audioClock": 4337.060861678005,
+      "chunks": 2828,
+      "committedBytes": 52518474,
+      "storageUsage": 43092771,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4336.944199036,
+      "jsHeapUsedBytes": 7095060
+    },
+    {
+      "recording": true,
+      "audioClock": 4367.220680272108,
+      "chunks": 2847,
+      "committedBytes": 52870890,
+      "storageUsage": 43509493,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4367.110103967,
+      "jsHeapUsedBytes": 7673988
+    },
+    {
+      "recording": true,
+      "audioClock": 4397.351473922902,
+      "chunks": 2867,
+      "committedBytes": 53243668,
+      "storageUsage": 43623974,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4397.242835863,
+      "jsHeapUsedBytes": 7749076
+    },
+    {
+      "recording": true,
+      "audioClock": 4427.511292517007,
+      "chunks": 2887,
+      "committedBytes": 53613542,
+      "storageUsage": 44530525,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4427.400865752,
+      "jsHeapUsedBytes": 7303412
+    },
+    {
+      "recording": true,
+      "audioClock": 4457.682721088436,
+      "chunks": 2906,
+      "committedBytes": 53965958,
+      "storageUsage": 45004111,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4457.567007363,
+      "jsHeapUsedBytes": 7572652
+    },
+    {
+      "recording": true,
+      "audioClock": 4487.830929705216,
+      "chunks": 2926,
+      "committedBytes": 54338736,
+      "storageUsage": 45451142,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4487.718823706,
+      "jsHeapUsedBytes": 7824884
+    },
+    {
+      "recording": true,
+      "audioClock": 4517.970430839002,
+      "chunks": 2946,
+      "committedBytes": 54710062,
+      "storageUsage": 35384180,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4517.859173625,
+      "jsHeapUsedBytes": 6837540
+    },
+    {
+      "recording": true,
+      "audioClock": 4548.121541950113,
+      "chunks": 2965,
+      "committedBytes": 55066125,
+      "storageUsage": 35795249,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4548.004092278,
+      "jsHeapUsedBytes": 7234080
+    },
+    {
+      "recording": true,
+      "audioClock": 4578.2900680272105,
+      "chunks": 2985,
+      "committedBytes": 55438177,
+      "storageUsage": 36237209,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4578.174032152,
+      "jsHeapUsedBytes": 7705348
+    },
+    {
+      "recording": true,
+      "audioClock": 4608.420861678004,
+      "chunks": 3004,
+      "committedBytes": 55792771,
+      "storageUsage": 36649863,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4608.310891194,
+      "jsHeapUsedBytes": 7256300
+    },
+    {
+      "recording": true,
+      "audioClock": 4638.580680272109,
+      "chunks": 3024,
+      "committedBytes": 56164823,
+      "storageUsage": 37033243,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4638.46864753,
+      "jsHeapUsedBytes": 6923568
+    },
+    {
+      "recording": true,
+      "audioClock": 4668.720181405895,
+      "chunks": 3044,
+      "committedBytes": 56536875,
+      "storageUsage": 37457162,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4668.611660055,
+      "jsHeapUsedBytes": 7299636
+    },
+    {
+      "recording": true,
+      "audioClock": 4698.900317460318,
+      "chunks": 3063,
+      "committedBytes": 56890034,
+      "storageUsage": 37861652,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4698.788142068,
+      "jsHeapUsedBytes": 7843556
+    },
+    {
+      "recording": true,
+      "audioClock": 4729.0601360544215,
+      "chunks": 3083,
+      "committedBytes": 57262086,
+      "storageUsage": 38285429,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4728.947249272,
+      "jsHeapUsedBytes": 7554548
+    },
+    {
+      "recording": true,
+      "audioClock": 4759.222857142857,
+      "chunks": 3103,
+      "committedBytes": 57634847,
+      "storageUsage": 38657472,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4759.107633858,
+      "jsHeapUsedBytes": 6943924
+    },
+    {
+      "recording": true,
+      "audioClock": 4789.3710657596375,
+      "chunks": 3122,
+      "committedBytes": 57987280,
+      "storageUsage": 39057581,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4789.249095998,
+      "jsHeapUsedBytes": 7186144
+    },
+    {
+      "recording": true,
+      "audioClock": 4819.542494331065,
+      "chunks": 3142,
+      "committedBytes": 58357880,
+      "storageUsage": 39476407,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4819.423872279,
+      "jsHeapUsedBytes": 7848040
+    },
+    {
+      "recording": true,
+      "audioClock": 4849.690702947846,
+      "chunks": 3162,
+      "committedBytes": 58728463,
+      "storageUsage": 39925060,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4849.578632066,
+      "jsHeapUsedBytes": 7511376
+    },
+    {
+      "recording": true,
+      "audioClock": 4879.862131519274,
+      "chunks": 3181,
+      "committedBytes": 59080896,
+      "storageUsage": 40285744,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4879.746408057,
+      "jsHeapUsedBytes": 7491044
+    },
+    {
+      "recording": true,
+      "audioClock": 4910.030657596372,
+      "chunks": 3201,
+      "committedBytes": 59452222,
+      "storageUsage": 40716956,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4909.92209674,
+      "jsHeapUsedBytes": 7577976
+    },
+    {
+      "recording": true,
+      "audioClock": 4940.2020861678,
+      "chunks": 3221,
+      "committedBytes": 59822096,
+      "storageUsage": 41141533,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4940.091536571,
+      "jsHeapUsedBytes": 7002876
+    },
+    {
+      "recording": true,
+      "audioClock": 4970.350294784581,
+      "chunks": 3241,
+      "committedBytes": 60191953,
+      "storageUsage": 41541306,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 4970.240084389,
+      "jsHeapUsedBytes": 7726344
+    },
+    {
+      "recording": true,
+      "audioClock": 5000.530430839002,
+      "chunks": 3260,
+      "committedBytes": 60545838,
+      "storageUsage": 41925675,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5000.417932746,
+      "jsHeapUsedBytes": 7507416
+    },
+    {
+      "recording": true,
+      "audioClock": 5030.690249433106,
+      "chunks": 3280,
+      "committedBytes": 60916438,
+      "storageUsage": 42350944,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5030.575564586,
+      "jsHeapUsedBytes": 7743292
+    },
+    {
+      "recording": true,
+      "audioClock": 5060.861678004535,
+      "chunks": 3300,
+      "committedBytes": 61288473,
+      "storageUsage": 42787385,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5060.753508696,
+      "jsHeapUsedBytes": 7610820
+    },
+    {
+      "recording": true,
+      "audioClock": 5091.012789115646,
+      "chunks": 3319,
+      "committedBytes": 61642358,
+      "storageUsage": 43159069,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5090.895593442,
+      "jsHeapUsedBytes": 7785080
+    },
+    {
+      "recording": true,
+      "audioClock": 5121.181315192744,
+      "chunks": 3339,
+      "committedBytes": 62016588,
+      "storageUsage": 43578142,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5121.072663369,
+      "jsHeapUsedBytes": 7837588
+    },
+    {
+      "recording": true,
+      "audioClock": 5151.332426303855,
+      "chunks": 3358,
+      "committedBytes": 62369021,
+      "storageUsage": 43983190,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5151.211509657,
+      "jsHeapUsedBytes": 7872692
+    },
+    {
+      "recording": true,
+      "audioClock": 5181.500952380952,
+      "chunks": 3378,
+      "committedBytes": 62741799,
+      "storageUsage": 44403969,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5181.38603775,
+      "jsHeapUsedBytes": 7651020
+    },
+    {
+      "recording": true,
+      "audioClock": 5211.672380952381,
+      "chunks": 3398,
+      "committedBytes": 63114560,
+      "storageUsage": 44821482,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5211.564181217,
+      "jsHeapUsedBytes": 7909500
+    },
+    {
+      "recording": true,
+      "audioClock": 5241.861224489796,
+      "chunks": 3417,
+      "committedBytes": 63468445,
+      "storageUsage": 45170734,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5241.746756715,
+      "jsHeapUsedBytes": 7896576
+    },
+    {
+      "recording": true,
+      "audioClock": 5272.021043083901,
+      "chunks": 3437,
+      "committedBytes": 63838319,
+      "storageUsage": 45596133,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5271.908375316,
+      "jsHeapUsedBytes": 7971608
+    },
+    {
+      "recording": true,
+      "audioClock": 5302.212789115646,
+      "chunks": 3457,
+      "committedBytes": 64211097,
+      "storageUsage": 46029082,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5302.102219275,
+      "jsHeapUsedBytes": 7954144
+    },
+    {
+      "recording": true,
+      "audioClock": 5332.381315192743,
+      "chunks": 3476,
+      "committedBytes": 64562787,
+      "storageUsage": 46449650,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5332.264704989,
+      "jsHeapUsedBytes": 8060508
+    },
+    {
+      "recording": true,
+      "audioClock": 5362.561451247166,
+      "chunks": 3496,
+      "committedBytes": 64934839,
+      "storageUsage": 46863436,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5362.445864208,
+      "jsHeapUsedBytes": 8034696
+    },
+    {
+      "recording": true,
+      "audioClock": 5392.7212698412695,
+      "chunks": 3516,
+      "committedBytes": 65306891,
+      "storageUsage": 47294818,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5392.6027417,
+      "jsHeapUsedBytes": 7930088
+    },
+    {
+      "recording": true,
+      "audioClock": 5422.892698412698,
+      "chunks": 3535,
+      "committedBytes": 65660776,
+      "storageUsage": 47707612,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5422.781780443,
+      "jsHeapUsedBytes": 8080676
+    },
+    {
+      "recording": true,
+      "audioClock": 5453.061224489796,
+      "chunks": 3555,
+      "committedBytes": 66031359,
+      "storageUsage": 48102028,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5452.95373846,
+      "jsHeapUsedBytes": 8074416
+    },
+    {
+      "recording": true,
+      "audioClock": 5483.2616780045355,
+      "chunks": 3575,
+      "committedBytes": 66401233,
+      "storageUsage": 48532280,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5483.144166244,
+      "jsHeapUsedBytes": 8115456
+    },
+    {
+      "recording": true,
+      "audioClock": 5513.401179138322,
+      "chunks": 3594,
+      "committedBytes": 66752940,
+      "storageUsage": 48948349,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5513.294812344,
+      "jsHeapUsedBytes": 8622528
+    },
+    {
+      "recording": true,
+      "audioClock": 5543.581315192744,
+      "chunks": 3614,
+      "committedBytes": 67125718,
+      "storageUsage": 49418126,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5543.473798763,
+      "jsHeapUsedBytes": 7955100
+    },
+    {
+      "recording": true,
+      "audioClock": 5573.7614512471655,
+      "chunks": 3634,
+      "committedBytes": 67499205,
+      "storageUsage": 49824428,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5573.643232273,
+      "jsHeapUsedBytes": 8322252
+    },
+    {
+      "recording": true,
+      "audioClock": 5603.941587301587,
+      "chunks": 3653,
+      "committedBytes": 67851638,
+      "storageUsage": 50249276,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5603.825242658,
+      "jsHeapUsedBytes": 8122748
+    },
+    {
+      "recording": true,
+      "audioClock": 5634.101405895692,
+      "chunks": 3673,
+      "committedBytes": 68222964,
+      "storageUsage": 50688815,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5633.994781591,
+      "jsHeapUsedBytes": 8309528
+    },
+    {
+      "recording": true,
+      "audioClock": 5664.301859410431,
+      "chunks": 3693,
+      "committedBytes": 68595016,
+      "storageUsage": 51121987,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5664.190810382,
+      "jsHeapUsedBytes": 8674408
+    },
+    {
+      "recording": true,
+      "audioClock": 5694.461678004535,
+      "chunks": 3712,
+      "committedBytes": 68948158,
+      "storageUsage": 51524807,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5694.36180193,
+      "jsHeapUsedBytes": 6011068
+    },
+    {
+      "recording": true,
+      "audioClock": 5724.662131519274,
+      "chunks": 3732,
+      "committedBytes": 69319484,
+      "storageUsage": 51951360,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5724.555795742,
+      "jsHeapUsedBytes": 8906988
+    },
+    {
+      "recording": true,
+      "audioClock": 5754.8422675736965,
+      "chunks": 3752,
+      "committedBytes": 69689358,
+      "storageUsage": 52408192,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5754.728714587,
+      "jsHeapUsedBytes": 6437144
+    },
+    {
+      "recording": true,
+      "audioClock": 5785.051428571429,
+      "chunks": 3772,
+      "committedBytes": 70057763,
+      "storageUsage": 52844237,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5784.935830576,
+      "jsHeapUsedBytes": 8133672
+    },
+    {
+      "recording": true,
+      "audioClock": 5815.211247165533,
+      "chunks": 3791,
+      "committedBytes": 70409470,
+      "storageUsage": 53278491,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5815.107918983,
+      "jsHeapUsedBytes": 6007496
+    },
+    {
+      "recording": true,
+      "audioClock": 5845.420408163265,
+      "chunks": 3811,
+      "committedBytes": 70780070,
+      "storageUsage": 53733194,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5845.314238491,
+      "jsHeapUsedBytes": 8960096
+    },
+    {
+      "recording": true,
+      "audioClock": 5875.620861678005,
+      "chunks": 3831,
+      "committedBytes": 71150653,
+      "storageUsage": 54174102,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5875.507544124,
+      "jsHeapUsedBytes": 9033376
+    },
+    {
+      "recording": true,
+      "audioClock": 5905.800997732426,
+      "chunks": 3851,
+      "committedBytes": 71520528,
+      "storageUsage": 54618942,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5905.692627415,
+      "jsHeapUsedBytes": 8916592
+    },
+    {
+      "recording": true,
+      "audioClock": 5936.001451247165,
+      "chunks": 3870,
+      "committedBytes": 71874412,
+      "storageUsage": 55029694,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5935.888721673,
+      "jsHeapUsedBytes": 8778108
+    },
+    {
+      "recording": true,
+      "audioClock": 5966.181587301588,
+      "chunks": 3890,
+      "committedBytes": 72245737,
+      "storageUsage": 55458476,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5966.072643921,
+      "jsHeapUsedBytes": 8981920
+    },
+    {
+      "recording": true,
+      "audioClock": 5996.361723356009,
+      "chunks": 3910,
+      "committedBytes": 72615595,
+      "storageUsage": 55860109,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 5996.250712911,
+      "jsHeapUsedBytes": 9007836
+    },
+    {
+      "recording": true,
+      "audioClock": 6026.550566893424,
+      "chunks": 3929,
+      "committedBytes": 72968754,
+      "storageUsage": 56264003,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6026.44120481,
+      "jsHeapUsedBytes": 9002000
+    },
+    {
+      "recording": true,
+      "audioClock": 6056.721995464853,
+      "chunks": 3949,
+      "committedBytes": 73340806,
+      "storageUsage": 56684496,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6056.615675979,
+      "jsHeapUsedBytes": 8994260
+    },
+    {
+      "recording": true,
+      "audioClock": 6086.902131519274,
+      "chunks": 3969,
+      "committedBytes": 73712841,
+      "storageUsage": 46558425,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6086.78974328,
+      "jsHeapUsedBytes": 8854484
+    },
+    {
+      "recording": true,
+      "audioClock": 6117.070657596372,
+      "chunks": 3988,
+      "committedBytes": 74065274,
+      "storageUsage": 46953586,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6116.958480532,
+      "jsHeapUsedBytes": 8953944
+    },
+    {
+      "recording": true,
+      "audioClock": 6147.250793650794,
+      "chunks": 4008,
+      "committedBytes": 74436600,
+      "storageUsage": 47379136,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6147.138289701,
+      "jsHeapUsedBytes": 9092112
+    },
+    {
+      "recording": true,
+      "audioClock": 6177.422222222222,
+      "chunks": 4028,
+      "committedBytes": 74806474,
+      "storageUsage": 47814384,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6177.306014382,
+      "jsHeapUsedBytes": 9096664
+    },
+    {
+      "recording": true,
+      "audioClock": 6207.59074829932,
+      "chunks": 4047,
+      "committedBytes": 75159616,
+      "storageUsage": 48191672,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6207.47511151,
+      "jsHeapUsedBytes": 9094952
+    },
+    {
+      "recording": true,
+      "audioClock": 6237.762176870749,
+      "chunks": 4067,
+      "committedBytes": 75530942,
+      "storageUsage": 48657628,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6237.648123448,
+      "jsHeapUsedBytes": 9166648
+    },
+    {
+      "recording": true,
+      "audioClock": 6267.9510204081635,
+      "chunks": 4087,
+      "committedBytes": 75903720,
+      "storageUsage": 49108247,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6267.838357996,
+      "jsHeapUsedBytes": 9184880
+    },
+    {
+      "recording": true,
+      "audioClock": 6298.131156462585,
+      "chunks": 4106,
+      "committedBytes": 76256879,
+      "storageUsage": 49544290,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6298.019244192,
+      "jsHeapUsedBytes": 9234140
+    },
+    {
+      "recording": true,
+      "audioClock": 6328.311292517007,
+      "chunks": 4126,
+      "committedBytes": 76628188,
+      "storageUsage": 49985263,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6328.195078273,
+      "jsHeapUsedBytes": 9156268
+    },
+    {
+      "recording": true,
+      "audioClock": 6358.4914285714285,
+      "chunks": 4146,
+      "committedBytes": 77000240,
+      "storageUsage": 50481873,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6358.375694923,
+      "jsHeapUsedBytes": 9202808
+    },
+    {
+      "recording": true,
+      "audioClock": 6388.67156462585,
+      "chunks": 4165,
+      "committedBytes": 77352673,
+      "storageUsage": 50904891,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6388.556784629,
+      "jsHeapUsedBytes": 9203240
+    },
+    {
+      "recording": true,
+      "audioClock": 6418.860408163266,
+      "chunks": 4185,
+      "committedBytes": 77723999,
+      "storageUsage": 51350127,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6418.742210324,
+      "jsHeapUsedBytes": 9231576
+    },
+    {
+      "recording": true,
+      "audioClock": 6449.040544217687,
+      "chunks": 4205,
+      "committedBytes": 78096034,
+      "storageUsage": 51760975,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6448.928800835,
+      "jsHeapUsedBytes": 9346704
+    },
+    {
+      "recording": true,
+      "audioClock": 6479.232290249433,
+      "chunks": 4224,
+      "committedBytes": 78452097,
+      "storageUsage": 52178506,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6479.115562629,
+      "jsHeapUsedBytes": 9300828
+    },
+    {
+      "recording": true,
+      "audioClock": 6509.412426303855,
+      "chunks": 4244,
+      "committedBytes": 78823423,
+      "storageUsage": 52640087,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6509.291943084,
+      "jsHeapUsedBytes": 9351976
+    },
+    {
+      "recording": true,
+      "audioClock": 6539.592562358277,
+      "chunks": 4264,
+      "committedBytes": 79195475,
+      "storageUsage": 53078593,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6539.474245137,
+      "jsHeapUsedBytes": 9304356
+    },
+    {
+      "recording": true,
+      "audioClock": 6569.752380952381,
+      "chunks": 4283,
+      "committedBytes": 79549360,
+      "storageUsage": 53497209,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6569.644595254,
+      "jsHeapUsedBytes": 9382648
+    },
+    {
+      "recording": true,
+      "audioClock": 6599.941224489796,
+      "chunks": 4303,
+      "committedBytes": 79921395,
+      "storageUsage": 53907621,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6599.832037454,
+      "jsHeapUsedBytes": 9371856
+    },
+    {
+      "recording": true,
+      "audioClock": 6630.130068027211,
+      "chunks": 4323,
+      "committedBytes": 80292721,
+      "storageUsage": 54358215,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6630.022552734,
+      "jsHeapUsedBytes": 9424868
+    },
+    {
+      "recording": true,
+      "audioClock": 6660.3305215419505,
+      "chunks": 4342,
+      "committedBytes": 80643702,
+      "storageUsage": 54805853,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6660.215205531,
+      "jsHeapUsedBytes": 9400464
+    },
+    {
+      "recording": true,
+      "audioClock": 6690.501950113378,
+      "chunks": 4362,
+      "committedBytes": 81017206,
+      "storageUsage": 55270436,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6690.38565895,
+      "jsHeapUsedBytes": 9431048
+    },
+    {
+      "recording": true,
+      "audioClock": 6720.682086167801,
+      "chunks": 4382,
+      "committedBytes": 81387063,
+      "storageUsage": 55681802,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6720.562834606,
+      "jsHeapUsedBytes": 9384076
+    },
+    {
+      "recording": true,
+      "audioClock": 6750.88253968254,
+      "chunks": 4401,
+      "committedBytes": 81740222,
+      "storageUsage": 56084614,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6750.765502366,
+      "jsHeapUsedBytes": 9505736
+    },
+    {
+      "recording": true,
+      "audioClock": 6781.071383219954,
+      "chunks": 4421,
+      "committedBytes": 82110822,
+      "storageUsage": 56524974,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6780.954215827,
+      "jsHeapUsedBytes": 9458840
+    },
+    {
+      "recording": true,
+      "audioClock": 6811.271836734694,
+      "chunks": 4441,
+      "committedBytes": 82484309,
+      "storageUsage": 56927915,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6811.152625295,
+      "jsHeapUsedBytes": 9618712
+    },
+    {
+      "recording": true,
+      "audioClock": 6841.451972789116,
+      "chunks": 4460,
+      "committedBytes": 82838920,
+      "storageUsage": 57308597,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6841.342695146,
+      "jsHeapUsedBytes": 9400076
+    },
+    {
+      "recording": true,
+      "audioClock": 6871.652426303855,
+      "chunks": 4480,
+      "committedBytes": 83210246,
+      "storageUsage": 57778031,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6871.532637445,
+      "jsHeapUsedBytes": 9519052
+    },
+    {
+      "recording": true,
+      "audioClock": 6901.852879818594,
+      "chunks": 4500,
+      "committedBytes": 83583024,
+      "storageUsage": 58256627,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6901.736525606,
+      "jsHeapUsedBytes": 9595816
+    },
+    {
+      "recording": true,
+      "audioClock": 6932.050430839002,
+      "chunks": 4519,
+      "committedBytes": 83934714,
+      "storageUsage": 58684931,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6931.932343973,
+      "jsHeapUsedBytes": 9688040
+    },
+    {
+      "recording": true,
+      "audioClock": 6962.250884353742,
+      "chunks": 4539,
+      "committedBytes": 84306040,
+      "storageUsage": 59137272,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6962.139312687,
+      "jsHeapUsedBytes": 9472348
+    },
+    {
+      "recording": true,
+      "audioClock": 6992.451337868481,
+      "chunks": 4559,
+      "committedBytes": 84676640,
+      "storageUsage": 59588682,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 6992.335944059,
+      "jsHeapUsedBytes": 9542236
+    },
+    {
+      "recording": true,
+      "audioClock": 7022.660498866213,
+      "chunks": 4578,
+      "committedBytes": 85029799,
+      "storageUsage": 60025445,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7022.548030881,
+      "jsHeapUsedBytes": 9615276
+    },
+    {
+      "recording": true,
+      "audioClock": 7052.860952380953,
+      "chunks": 4598,
+      "committedBytes": 85400382,
+      "storageUsage": 60478328,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7052.750033666,
+      "jsHeapUsedBytes": 9798224
+    },
+    {
+      "recording": true,
+      "audioClock": 7083.070113378685,
+      "chunks": 4618,
+      "committedBytes": 85770256,
+      "storageUsage": 60925897,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7082.961775747,
+      "jsHeapUsedBytes": 9548012
+    },
+    {
+      "recording": true,
+      "audioClock": 7113.261859410431,
+      "chunks": 4638,
+      "committedBytes": 86142308,
+      "storageUsage": 61374051,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7113.145218037,
+      "jsHeapUsedBytes": 9685044
+    },
+    {
+      "recording": true,
+      "audioClock": 7143.46231292517,
+      "chunks": 4657,
+      "committedBytes": 86495467,
+      "storageUsage": 61785075,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7143.348232959,
+      "jsHeapUsedBytes": 7894140
+    },
+    {
+      "recording": true,
+      "audioClock": 7173.662766439909,
+      "chunks": 4677,
+      "committedBytes": 86866776,
+      "storageUsage": 62199434,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7173.541250715,
+      "jsHeapUsedBytes": 9946128
+    },
+    {
+      "recording": true,
+      "audioClock": 7200.2902494331065,
+      "chunks": 4694,
+      "committedBytes": 87180697,
+      "storageUsage": 54679416,
+      "storageQuota": 961640974,
+      "elapsedSeconds": 7200.1739507,
+      "jsHeapUsedBytes": 9657616
+    }
+  ],
+  "elapsedSeconds": 7200.186648578,
+  "audioClockSeconds": 7200.211882086168,
+  "finalizeMs": 14819.948127999902,
+  "saved": {
+    "id": "bfc18b6c-0f84-4dea-8cc6-605d5207e584",
+    "complete": true,
+    "size": 87201767,
+    "durationMs": 7200258,
+    "sha256": "65345e98bb0421c27c6f5fc40bca3519f289d042ef7d2e7a59121c8df54995ce",
+    "sharedTrackLive": true,
+    "pending": 0
+  },
+  "replay": {
+    "sha256": "65345e98bb0421c27c6f5fc40bca3519f289d042ef7d2e7a59121c8df54995ce",
+    "played": true,
+    "requestBlocked": true
+  },
+  "decodedSeconds": 7200.1805,
+  "allAudioDecoded": true,
+  "elapsedMs": 7238162,
+  "cleanup": {
+    "stage": "complete",
+    "startedAt": "2026-11-29T20:51:59.038Z",
+    "timeoutMs": 30000,
+    "elapsedMs": 86
+  }
+}
