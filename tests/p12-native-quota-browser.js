@@ -1,6 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
+const {committedAudioDigest}=require("./class-audio-test-digest.js");
 runBrowserTest("p12-native-quota",async test=>{
  const {page,context,baseURL}=test;
  assert.equal(test.engineName,"chromium","Native quota override requires Chromium CDP");
@@ -57,6 +58,10 @@ runBrowserTest("p12-native-quota",async test=>{
  assert.ok(failure.drafts.length===1||failure.saved.length===1,"Committed audio must survive the native failure");
  const draft=failure.drafts[0],committedBytes=draft?.committedBytes||failure.saved[0].size;
  assert.ok(committedBytes>100);
+ if(draft){
+  test.report.committedDigest=await page.evaluate(committedAudioDigest,draft.id);
+  assert.equal(test.report.committedDigest.bytes,committedBytes);
+ }
  await cdp.send("Storage.overrideQuotaForOrigin",{origin});
  test.report.restored=await cdp.send("Storage.getUsageAndQuota",{origin});
  assert.equal(test.report.restored.overrideActive,false);
@@ -71,9 +76,11 @@ runBrowserTest("p12-native-quota",async test=>{
   if(id)await ROBOTITO_CLASS_AUDIO.recoverRecording(id);
   const rows=await ROBOTITO_CLASS_AUDIO.listRecordings(),row=rows.find(value=>value.sessionId==="native-quota");
   await ROBOTITO_CLASS_AUDIO.render();
-  return {complete:row.complete,bytes:row.size,blobBytes:row.blob.size,pending:(await ROBOTITO_CLASS_AUDIO.listPending()).length};
+  const sha256=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",await row.blob.arrayBuffer()))).map(x=>x.toString(16).padStart(2,"0")).join("");
+  return {complete:row.complete,bytes:row.size,blobBytes:row.blob.size,pending:(await ROBOTITO_CLASS_AUDIO.listPending()).length,sha256};
  },draft?.id||null);
- assert.deepEqual(test.report.recovery,{complete:false,bytes:committedBytes,blobBytes:committedBytes,pending:0});
+ assert.deepEqual({...test.report.recovery,sha256:undefined},{complete:false,bytes:committedBytes,blobBytes:committedBytes,pending:0,sha256:undefined});
+ if(draft)assert.equal(test.report.recovery.sha256,test.report.committedDigest.sha256);
  await page.locator('[data-tab="class"]').click();await context.setOffline(true);
  test.report.replayed=await page.evaluate(async()=>{
   const player=document.querySelector("#classRecordingsList audio");await player.play();

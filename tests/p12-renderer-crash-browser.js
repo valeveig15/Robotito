@@ -1,6 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
+const {committedAudioDigest}=require("./class-audio-test-digest.js");
 runBrowserTest("p12-renderer-crash",async test=>{
  const {context,baseURL}=test;let page=test.page;
  assert.equal(test.engineName,"chromium","Renderer crash control requires Chromium CDP");
@@ -26,6 +27,8 @@ runBrowserTest("p12-renderer-crash",async test=>{
   return {id:draft.id,committedBytes:draft.committedBytes,chunkCount:draft.chunkCount,leaseUntil:draft.leaseUntil,
    recording:ROBOTITO_CLASS_AUDIO.isRecording()};
  });assert.equal(test.report.before.recording,true);
+ test.report.before.digest=await page.evaluate(committedAudioDigest,test.report.before.id);
+ assert.ok(test.report.before.digest.bytes>=test.report.before.committedBytes);
  test.phase("crash-native-renderer-without-pagehide");
  const cdp=await context.newCDPSession(page),crashed=page.waitForEvent("crash",{timeout:15000});
  const command=cdp.send("Page.crash").catch(error=>String(error.message));
@@ -44,11 +47,12 @@ runBrowserTest("p12-renderer-crash",async test=>{
  assert.ok(draft.chunkCount>=test.report.before.chunkCount);
  // The existing real-time writer lease must expire before another page claims it.
  await page.waitForTimeout(Math.max(0,draft.leaseUntil-Date.now()+100));
- test.report.recovered=await page.evaluate(async id=>{
+ test.report.recovered=await page.evaluate(async({id,prefixBytes})=>{
   const row=await ROBOTITO_CLASS_AUDIO.recoverRecording(id);await ROBOTITO_CLASS_AUDIO.render();
-  return {complete:row.complete,bytes:row.size,blobBytes:row.blob.size,pending:(await ROBOTITO_CLASS_AUDIO.listPending()).length};
- },draft.id);
- assert.deepEqual(test.report.recovered,{complete:false,bytes:draft.committedBytes,blobBytes:draft.committedBytes,pending:0});
+  const prefixSha256=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",await row.blob.slice(0,prefixBytes).arrayBuffer()))).map(x=>x.toString(16).padStart(2,"0")).join("");
+  return {complete:row.complete,bytes:row.size,blobBytes:row.blob.size,pending:(await ROBOTITO_CLASS_AUDIO.listPending()).length,prefixSha256};
+ },{id:draft.id,prefixBytes:test.report.before.digest.bytes});
+ assert.deepEqual(test.report.recovered,{complete:false,bytes:draft.committedBytes,blobBytes:draft.committedBytes,pending:0,prefixSha256:test.report.before.digest.sha256});
  await page.locator('[data-tab="class"]').click();await context.setOffline(true);
  test.report.replayed=await page.evaluate(async()=>{
   const player=document.querySelector("#classRecordingsList audio");await player.play();const result=!player.paused;player.pause();return result;
