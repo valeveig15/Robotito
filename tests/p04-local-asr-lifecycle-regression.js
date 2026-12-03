@@ -71,5 +71,9 @@ function fixture(gpu){
   eq(probe.loads[0]?.options.device,device,label+" selects a usable backend before loading ONNX");
   probe.loads[0].resolve(async()=>({text:"ready"}));eq(await starting,true,label+" starts");probe.api.stop();
  }
+ const stalled=fixture({requestAdapter:()=>new Promise(()=>{})}),waiting=stalled.start();
+ await new Promise(resolve=>setTimeout(resolve,1600));await tick();
+ eq(stalled.loads[0]?.options.device,"wasm","A stalled adapter request falls back within its real deadline");
+ stalled.loads[0].resolve(async()=>({text:"ready"}));eq(await waiting,true,"A stalled GPU cannot block ASR startup");stalled.api.stop();
  console.log("P04 local ASR resource/retry lifecycle:",checks,"checks");
 })().catch(error=>{console.error(error);process.exitCode=1;});
