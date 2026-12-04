@@ -306,3 +306,21 @@ Las pruebas de aislamiento de respuestas en `test:p04` pasan de 17 a 21 comproba
 El informe `test-results/p06-voices-<motor>-<semilla>.json` identifica motor, commit, casos y errores. La captura de controles móviles se conserva como evidencia visual; los encabezados flotantes se ocultan únicamente al tomar esa imagen para que no tapen el elemento completo. No se modifica su comportamiento normal. Véanse [P06-STATUS.md](P06-STATUS.md) y la matriz manual [P06-VOICE-ACCEPTANCE.md](P06-VOICE-ACCEPTANCE.md).
 
 Firefox en CI dispone de PulseAudio con `module-null-sink`: el motor decodifica y reproduce la señal de prueba, pero la salida se descarta. Sin un backend de audio, la primera ejecución informó un error multimedia y la comprobación falló. La suite exige `currentTime > 0` durante reproducción y expone inmediatamente el código/mensaje de un error nativo. Esto prueba el recorrido del navegador y no sustituye altavoces o micrófonos físicos. Referencia: [salida virtual de PulseAudio](https://wiki.freedesktop.org/www/Software/PulseAudio/Documentation/User/Modules/#module-null-sink).
+
+## Grabación prolongada con reloj real
+
+`npm run test:p12:soak` comprueba seis segundos de captura nativa, historial de visitante consentido, persistencia tras recarga, reproducción sin red, descarga íntegra y decodificación completa con FFmpeg. Requiere Chromium y `ffmpeg` en PATH. Para medir dos horas reales: `ROBOTITO_SOAK_SECONDS=7200 npm run test:p12:soak`. El ejecutor registra tiempo de pared, reloj de audio, fragmentos, uso de almacenamiento y memoria del navegador; no acelera el reloj ni usa micrófono físico. Conserva avances cada 30 segundos en `test-results/p12-class-endurance-progress.json`.
+
+`class-endurance.yml` permite ejecutar dos horas desde Actions (`workflow_dispatch`) o al añadir la etiqueta `validate-two-hour-recording` a un PR. Conserva JSON de progreso/final, incluso si falla. La variante breve permanece en CI ordinaria. Instalar FFmpeg es obligatorio: la ausencia de decodificador falla la prueba.
+
+`npm run test:p12:storage` añade dos escenarios Chromium/CDP con grabador e IndexedDB nativos: cuota impuesta al origen y caída del renderizador mientras graba. Exige conservación de fragmentos, reserva de escritura real, recuperación parcial, integridad SHA-256 y reproducción sin red. No simula un corte eléctrico ni un disco físicamente lleno. `npm run test:p10-p11` incluye seis zonas horarias y transiciones de una hora y media hora.
+
+El ensayo de caída filtra la memoria de los volcados mediante `/proc/self/coredump_filter`, solo si existe y únicamente para su proceso y los hijos que lanza. Evita que el volcado de una caída deliberada bloquee la observación del evento en Linux; no cambia la configuración global ni sustituye `Page.crash`. El informe indica si se aplicó. Véase el [diagnóstico upstream](https://github.com/microsoft/playwright/issues/44094).
+
+Las condiciones que leen IndexedDB de forma asíncrona usan `waitForAsyncCondition` del ejecutor de navegador. Playwright 1.56 considera verdadero el objeto Promise de `waitForFunction` antes de resolver su valor; por eso no debe usarse `waitForFunction(async ...)`. La regresión P02 exige volver a consultar resultados falsos, propagar errores y vencer aun si la promesa no termina.
+
+Restaurar o deshacer una copia desde la interfaz recarga la página. Las pruebas esperan `domcontentloaded` de esa navegación antes de verificar registros y bytes; leer un Blob en el documento saliente provoca `NotReadableError` en WebKit.
+
+## Evaluaciones públicas optativas
+
+[P01-P12-EXTERNAL-VALIDATION.md](P01-P12-EXTERNAL-VALIDATION.md) contiene comandos, selección, licencias, resultados y límites de MASSIVE, ESC-50 y FLEURS. `scripts/download-validation-corpora.py` descarga solo al invocarlo explícitamente. No forma parte de la aplicación ni de `npm test`. Los modelos se ejecutan realmente; las omisiones y transcripciones vacías se conservan. La CI comprueba los cálculos de WER y la integridad de reanudación sin descargar los corpus. Una ejecución completada del evaluador no certifica precisión suficiente.

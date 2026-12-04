@@ -11,7 +11,7 @@ const SPLIT_BY_FOLD=Object.freeze({1:"development",2:"development",3:"developmen
 const CATEGORIES=Object.freeze({
  crying_baby:"cry",sneezing:"sneeze",coughing:"cough",
  laughing:"laugh",clapping:"clap",
- door_knock:"impact",glass_breaking:"impact",mouse_click:"impact",
+ door_wood_knock:"impact",glass_breaking:"impact",mouse_click:"impact",
  fireworks:"impact",vacuum_cleaner:"noise",washing_machine:"noise",
  clock_tick:"noise",breathing:"noise",wind:"noise",rain:"noise"
 });

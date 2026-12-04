@@ -1,0 +1,1762 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 2,
+  "dataset": "FLEURS",
+  "source": "https://huggingface.co/datasets/google/fleurs/resolve/ec530e4925be650ff805e8863741d4ad80749e74/",
+  "license": "CC-BY-4.0",
+  "selection": "first ten WAV archive members per language; original test split",
+  "physicalHardware": false,
+  "sourceType": "public prerecorded human speech into Web Audio MediaStream",
+  "inputProcessing": "Unmodified corpus amplitude; no getUserMedia microphone AGC, noise suppression or echo cancellation",
+  "timingMethod": "Real performance.now intervals between production processing/listening callbacks; afterAudioMs includes a deliberate >=4s settling wait and is not inference latency",
+  "softwareCommit": "8c2bf5d3adc5e9fb77c104d2304a1c43d7ad52f0",
+  "sourceSha256": "e1cb95acc1fde5a4e221cc70b0f27c6f8e9906d3a0f982e543f945825081db07",
+  "status": "completed",
+  "startedAt": "2026-12-03T16:55:48.679Z",
+  "modelRequests": [
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/tokenizer.json",
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/tokenizer_config.json",
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/config.json",
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/preprocessor_config.json",
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/onnx/encoder_model_quantized.onnx",
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/onnx/decoder_model_merged_quantized.onnx",
+    "https://huggingface.co/onnx-community/whisper-base/resolve/main/generation_config.json"
+  ],
+  "perLanguage": {
+    "es": {
+      "clips": 10,
+      "referenceWords": 235,
+      "wordErrors": 26,
+      "emptyTranscripts": 0,
+      "timeouts": 0,
+      "wer": 0.11063829787234042
+    },
+    "en": {
+      "clips": 10,
+      "referenceWords": 212,
+      "wordErrors": 150,
+      "emptyTranscripts": 6,
+      "timeouts": 0,
+      "wer": 0.7075471698113207
+    },
+    "pt": {
+      "clips": 10,
+      "referenceWords": 260,
+      "wordErrors": 60,
+      "emptyTranscripts": 0,
+      "timeouts": 0,
+      "wer": 0.23076923076923078
+    },
+    "fr": {
+      "clips": 10,
+      "referenceWords": 306,
+      "wordErrors": 139,
+      "emptyTranscripts": 1,
+      "timeouts": 0,
+      "wer": 0.4542483660130719
+    },
+    "it": {
+      "clips": 10,
+      "referenceWords": 235,
+      "wordErrors": 44,
+      "emptyTranscripts": 0,
+      "timeouts": 0,
+      "wer": 0.18723404255319148
+    },
+    "de": {
+      "clips": 10,
+      "referenceWords": 245,
+      "wordErrors": 54,
+      "emptyTranscripts": 0,
+      "timeouts": 0,
+      "wer": 0.22040816326530613
+    }
+  },
+  "resumedFrom": {
+    "startedAt": "2026-11-29T19:05:06.662Z",
+    "softwareCommit": "c86a5a63ae7f35cb5a084bbc9e0996471985f457",
+    "browserVersion": "141.0.7390.37",
+    "modelRequests": [
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/tokenizer.json",
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/tokenizer_config.json",
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/config.json",
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/preprocessor_config.json",
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/onnx/encoder_model_quantized.onnx",
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/onnx/decoder_model_merged_quantized.onnx",
+      "https://huggingface.co/onnx-community/whisper-base/resolve/main/generation_config.json"
+    ],
+    "modelLoadMs": 41383.936631,
+    "rows": 40,
+    "reason": "previous execution interrupted"
+  },
+  "browserVersion": "141.0.7390.37",
+  "platform": "linux",
+  "modelLoadMs": 53596.842446999995,
+  "modelLoaded": true,
+  "networkBlocked": true,
+  "finishedAt": "2026-12-03T17:03:43.618Z",
+  "rows": [
+    {
+      "id": "2001",
+      "language": "es",
+      "sha256": "861ceedc4d50fbe52fc89b6d0c0fa740b9cd6fa668388e754064847386af0faf",
+      "durationSeconds": 12.84,
+      "segments": 1,
+      "elapsedMs": 19910.100000000093,
+      "afterAudioMs": 7078.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4333.200000000186
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 17396.5,
+          "fromFileEndMs": 4564.800000000047,
+          "afterSegmentFinalizedMs": 4350,
+          "segmentDurationSeconds": 10.971300000000047
+        }
+      ],
+      "referenceWords": 29,
+      "wordErrors": 2,
+      "wer": 0.06896551724137931,
+      "wallMs": 20077.905176
+    },
+    {
+      "id": "1852",
+      "language": "es",
+      "sha256": "5b0fcf5b42064d33a36d26dab527cb230b4751587b4066ef11157ea603586d8d",
+      "durationSeconds": 21.36,
+      "segments": 1,
+      "elapsedMs": 26638.600000000093,
+      "afterAudioMs": 4007.1999999999534,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4758.199999999953
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 22630.600000000093,
+          "fromFileEndMs": -0.8000000000465661,
+          "afterSegmentFinalizedMs": 4779,
+          "segmentDurationSeconds": 16.08109999999986
+        }
+      ],
+      "referenceWords": 51,
+      "wordErrors": 6,
+      "wer": 0.11764705882352941,
+      "wallMs": 26821.657259999993
+    },
+    {
+      "id": "1764",
+      "language": "es",
+      "sha256": "0576e73da35ef17b6ce6396d31b32830b7ab19cea98f9f5db68de3756dc3d4fc",
+      "durationSeconds": 9.72,
+      "segments": 1,
+      "elapsedMs": 16234.300000000047,
+      "afterAudioMs": 6504.300000000047,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3725.399999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13729.899999999907,
+          "fromFileEndMs": 3999.899999999907,
+          "afterSegmentFinalizedMs": 3745,
+          "segmentDurationSeconds": 7.521
+        }
+      ],
+      "referenceWords": 22,
+      "wordErrors": 0,
+      "wer": 0,
+      "wallMs": 16310.624929000012
+    },
+    {
+      "id": "1770",
+      "language": "es",
+      "sha256": "275d5d9dcbfb7099b9aac08ea81fc7383b94e085a683d127ce4d8ff742cb3961",
+      "durationSeconds": 8.58,
+      "segments": 1,
+      "elapsedMs": 15215.300000000047,
+      "afterAudioMs": 4004.5999999998603,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3506.5
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 11210.200000000186,
+          "fromFileEndMs": -0.5,
+          "afterSegmentFinalizedMs": 3521,
+          "segmentDurationSeconds": 5.759800000000046
+        }
+      ],
+      "referenceWords": 15,
+      "wordErrors": 0,
+      "wer": 0,
+      "wallMs": 15304.465452000004
+    },
+    {
+      "id": "1799",
+      "language": "es",
+      "sha256": "675d977de02f4ae1314252277c44375f9969732cb80db56e024b853fbbb939f7",
+      "durationSeconds": 10.62,
+      "segments": 1,
+      "elapsedMs": 16935,
+      "afterAudioMs": 4004,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3844.899999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 12929.799999999814,
+          "fromFileEndMs": -1.2000000001862645,
+          "afterSegmentFinalizedMs": 3848,
+          "segmentDurationSeconds": 6.4101999999999535
+        }
+      ],
+      "referenceWords": 14,
+      "wordErrors": 3,
+      "wer": 0.21428571428571427,
+      "wallMs": 17042.197398999997
+    },
+    {
+      "id": "1820",
+      "language": "es",
+      "sha256": "27c060cfd8abfffe6f31dc41b3e1fb8ab0adef25ac8347a038c6ef1e536077f8",
+      "durationSeconds": 9.78,
+      "segments": 1,
+      "elapsedMs": 17726.90000000014,
+      "afterAudioMs": 4003.2000000001863,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3939.6999999999534
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13723.5,
+          "fromFileEndMs": -0.19999999995343387,
+          "afterSegmentFinalizedMs": 3943,
+          "segmentDurationSeconds": 8.2695
+        }
+      ],
+      "referenceWords": 23,
+      "wordErrors": 3,
+      "wer": 0.13043478260869565,
+      "wallMs": 17832.533119
+    },
+    {
+      "id": "1747",
+      "language": "es",
+      "sha256": "13b06188bd62a1a63ed350e6fe1a1ee8518db1ea7bc8f75d72849ca023de7c32",
+      "durationSeconds": 5.64,
+      "segments": 1,
+      "elapsedMs": 12822.300000000047,
+      "afterAudioMs": 4004.100000000093,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3393.1999999999534
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 8817.899999999907,
+          "fromFileEndMs": -0.30000000004656613,
+          "afterSegmentFinalizedMs": 3397,
+          "segmentDurationSeconds": 4.640299999999813
+        }
+      ],
+      "referenceWords": 9,
+      "wordErrors": 1,
+      "wer": 0.1111111111111111,
+      "wallMs": 12913.02384899999
+    },
+    {
+      "id": "1816",
+      "language": "es",
+      "sha256": "41b0e8fe385400d1d4653717d017c4b6f6666b63a21e5b13eb7e3d4d6149c3d4",
+      "durationSeconds": 10.26,
+      "segments": 1,
+      "elapsedMs": 17540,
+      "afterAudioMs": 4003.3000000000466,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4045.2999999998137
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13535.899999999907,
+          "fromFileEndMs": -0.8000000000465661,
+          "afterSegmentFinalizedMs": 4049,
+          "segmentDurationSeconds": 7.800100000000093
+        }
+      ],
+      "referenceWords": 24,
+      "wordErrors": 4,
+      "wer": 0.16666666666666666,
+      "wallMs": 17659.194462999993
+    },
+    {
+      "id": "1783",
+      "language": "es",
+      "sha256": "7459d655bf0ff1c24e46df4d94a0fbf02ebcd2b86eaa9c38f54f8e8ee7ac6273",
+      "durationSeconds": 10.68,
+      "segments": 1,
+      "elapsedMs": 17774.600000000093,
+      "afterAudioMs": 7100,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4010.899999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15268.600000000093,
+          "fromFileEndMs": 4594,
+          "afterSegmentFinalizedMs": 4029,
+          "segmentDurationSeconds": 9.940300000000047
+        }
+      ],
+      "referenceWords": 18,
+      "wordErrors": 3,
+      "wer": 0.16666666666666666,
+      "wallMs": 17905.67632900001
+    },
+    {
+      "id": "1794",
+      "language": "es",
+      "sha256": "14f6bbd87ddcf98ade6364dc21f7dff9d5d826429c1e1bd17ef12d2bebad0b8d",
+      "durationSeconds": 12.12,
+      "segments": 1,
+      "elapsedMs": 19687.300000000047,
+      "afterAudioMs": 7567.40000000014,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4061.6999999999534
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 17180.800000000047,
+          "fromFileEndMs": 5060.90000000014,
+          "afterSegmentFinalizedMs": 4077,
+          "segmentDurationSeconds": 11.610100000000093
+        }
+      ],
+      "referenceWords": 30,
+      "wordErrors": 4,
+      "wer": 0.13333333333333333,
+      "wallMs": 19810.129659
+    },
+    {
+      "id": "1904",
+      "language": "en",
+      "sha256": "33aca50159ec2e3cbcc894eb26faa916d6badb1b49fb75994973561540a7f012",
+      "durationSeconds": 10.56,
+      "segments": 1,
+      "elapsedMs": 14562.300000000047,
+      "afterAudioMs": 4006.899999999907,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3147.4000000001397
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 6604.200000000186,
+          "fromFileEndMs": -3951.1999999999534,
+          "afterSegmentFinalizedMs": 3155,
+          "segmentDurationSeconds": 2.23
+        }
+      ],
+      "referenceWords": 19,
+      "wordErrors": 13,
+      "wer": 0.6842105263157895,
+      "wallMs": 14662.148138999997
+    },
+    {
+      "id": "1675",
+      "language": "en",
+      "sha256": "7603cae3294309ef70d234180cefccc3b13865ee525262228a636069b9b62841",
+      "durationSeconds": 8.76,
+      "segments": 1,
+      "elapsedMs": 15956.600000000093,
+      "afterAudioMs": 7191.40000000014,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3654.3000000000466
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13450.800000000047,
+          "fromFileEndMs": 4685.600000000093,
+          "afterSegmentFinalizedMs": 3671,
+          "segmentDurationSeconds": 9.38
+        }
+      ],
+      "referenceWords": 21,
+      "wordErrors": 6,
+      "wer": 0.2857142857142857,
+      "wallMs": 16054.011601000006
+    },
+    {
+      "id": "1950",
+      "language": "en",
+      "sha256": "260bdd1a15e1d35bcc5d91667516ca3bc659285e10f94872182715bcd7880398",
+      "durationSeconds": 11.46,
+      "segments": 0,
+      "elapsedMs": 15472.5,
+      "afterAudioMs": 4008.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 33,
+      "wordErrors": 33,
+      "wer": 1,
+      "wallMs": 15584.53386700002
+    },
+    {
+      "id": "1728",
+      "language": "en",
+      "sha256": "b174be7730f0aab6a26762130b66f2125392b50550645727bd057d8479fb6219",
+      "durationSeconds": 5.76,
+      "segments": 0,
+      "elapsedMs": 9760.800000000047,
+      "afterAudioMs": 4009.3000000000466,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 15,
+      "wordErrors": 15,
+      "wer": 1,
+      "wallMs": 9842.733483999968
+    },
+    {
+      "id": "1972",
+      "language": "en",
+      "sha256": "bfa2f3fb72a05cbcb7c0000a460435f2d0eedca7c5cc90f01aacc89127df7f63",
+      "durationSeconds": 4.32,
+      "segments": 0,
+      "elapsedMs": 8320.5,
+      "afterAudioMs": 4009,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 16,
+      "wordErrors": 16,
+      "wer": 1,
+      "wallMs": 8391.613063999976
+    },
+    {
+      "id": "1938",
+      "language": "en",
+      "sha256": "3802ffc3e69c66e0d2e66652015bff0c6b1b8498bfb8670623eb4e34bc9e008d",
+      "durationSeconds": 11.42,
+      "segments": 1,
+      "elapsedMs": 18744.799999999814,
+      "afterAudioMs": 7326.09999999986,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3623.9000000001397
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 16241.199999999953,
+          "fromFileEndMs": 4822.5,
+          "afterSegmentFinalizedMs": 3638,
+          "segmentDurationSeconds": 12.3595
+        }
+      ],
+      "referenceWords": 20,
+      "wordErrors": 0,
+      "wer": 0,
+      "wallMs": 18886.712560999964
+    },
+    {
+      "id": "1876",
+      "language": "en",
+      "sha256": "6b3081a29a5bb6fc6434e8525690edc26b23844841e119c916183f4ba1863372",
+      "durationSeconds": 10.8,
+      "segments": 0,
+      "elapsedMs": 14806.100000000093,
+      "afterAudioMs": 4007.100000000093,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 16,
+      "wordErrors": 16,
+      "wer": 1,
+      "wallMs": 14954.196517999982
+    },
+    {
+      "id": "1914",
+      "language": "en",
+      "sha256": "14c9f40d7087ed487823917a9bc1838a037d78d315a694f7ace632651c612a61",
+      "durationSeconds": 6.96,
+      "segments": 0,
+      "elapsedMs": 10965.699999999953,
+      "afterAudioMs": 4010,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 16,
+      "wordErrors": 16,
+      "wer": 1,
+      "wallMs": 11035.824843999988
+    },
+    {
+      "id": "1846",
+      "language": "en",
+      "sha256": "8152d901627ad1bb88fee68b1f3adb706e33d2292bca02ef4d92465e2db4c84f",
+      "durationSeconds": 11.04,
+      "segments": 1,
+      "elapsedMs": 18360.199999999953,
+      "afterAudioMs": 7327,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3712.0999999998603
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15856.699999999953,
+          "fromFileEndMs": 4823.5,
+          "afterSegmentFinalizedMs": 3719,
+          "segmentDurationSeconds": 11.890199999999954
+        }
+      ],
+      "referenceWords": 23,
+      "wordErrors": 2,
+      "wer": 0.08695652173913043,
+      "wallMs": 18472.40997499996
+    },
+    {
+      "id": "1806",
+      "language": "en",
+      "sha256": "9514bffb9e0bd3397f2cf90041eff51b87e68293335f7ff904515a19f8d416e3",
+      "durationSeconds": 9.9,
+      "segments": 0,
+      "elapsedMs": 13899.699999999953,
+      "afterAudioMs": 4006.1999999999534,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 33,
+      "wordErrors": 33,
+      "wer": 1,
+      "wallMs": 14011.610537
+    },
+    {
+      "id": "1960",
+      "language": "pt",
+      "sha256": "9748e0f96f4b79ccabde80e12e20069c32cf70fdc214d4495ee73a177c0075c2",
+      "durationSeconds": 17.76,
+      "segments": 1,
+      "elapsedMs": 25353.59999999986,
+      "afterAudioMs": 4005.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4494.199999999953
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 21347.59999999986,
+          "fromFileEndMs": -0.5,
+          "afterSegmentFinalizedMs": 4506,
+          "segmentDurationSeconds": 16.07040000000014
+        }
+      ],
+      "referenceWords": 36,
+      "wordErrors": 3,
+      "wer": 0.08333333333333333,
+      "wallMs": 25527.058863000013
+    },
+    {
+      "id": "1769",
+      "language": "pt",
+      "sha256": "810845723a7d5c35d12bada43c6fafe612042ed3e37ed4e6c8de3f6e6cc2ee35",
+      "durationSeconds": 13.62,
+      "segments": 1,
+      "elapsedMs": 20352.899999999907,
+      "afterAudioMs": 6733.09999999986,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4095.899999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 17848.800000000047,
+          "fromFileEndMs": 4229,
+          "afterSegmentFinalizedMs": 4105,
+          "segmentDurationSeconds": 11.890100000000093
+        }
+      ],
+      "referenceWords": 24,
+      "wordErrors": 6,
+      "wer": 0.25,
+      "wallMs": 20469.33765199996
+    },
+    {
+      "id": "1853",
+      "language": "pt",
+      "sha256": "41624139a1ca1213a461a97ed4e2641e5fb27a3a4e1a783fd834f0197ab1beae",
+      "durationSeconds": 8.4,
+      "segments": 1,
+      "elapsedMs": 14579.899999999907,
+      "afterAudioMs": 4004.5999999998603,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3696.9000000001397
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 10574.199999999953,
+          "fromFileEndMs": -1.1000000000931323,
+          "afterSegmentFinalizedMs": 3705,
+          "segmentDurationSeconds": 5.937199999999954
+        }
+      ],
+      "referenceWords": 15,
+      "wordErrors": 8,
+      "wer": 0.5333333333333333,
+      "wallMs": 14661.004312000005
+    },
+    {
+      "id": "1660",
+      "language": "pt",
+      "sha256": "67d1875b08d9c67f684c20a5f479f3d59fcb876f55a61d1ba3ed5333d748bd9e",
+      "durationSeconds": 10.68,
+      "segments": 1,
+      "elapsedMs": 18156.299999999814,
+      "afterAudioMs": 7472.899999999907,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3764.5
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15652.299999999814,
+          "fromFileEndMs": 4968.899999999907,
+          "afterSegmentFinalizedMs": 3775,
+          "segmentDurationSeconds": 11.520600000000092
+        }
+      ],
+      "referenceWords": 17,
+      "wordErrors": 6,
+      "wer": 0.35294117647058826,
+      "wallMs": 18253.023167999985
+    },
+    {
+      "id": "1785",
+      "language": "pt",
+      "sha256": "2d2283d3e1c3468df711daf078a500531de647861672cad30449e04a3d1a4795",
+      "durationSeconds": 12.72,
+      "segments": 1,
+      "elapsedMs": 20503.699999999953,
+      "afterAudioMs": 7777.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4157.5
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 17998.5,
+          "fromFileEndMs": 5272.300000000047,
+          "afterSegmentFinalizedMs": 4168,
+          "segmentDurationSeconds": 13.099100000000092
+        }
+      ],
+      "referenceWords": 33,
+      "wordErrors": 5,
+      "wer": 0.15151515151515152,
+      "wallMs": 20643.56014299998
+    },
+    {
+      "id": "1863",
+      "language": "pt",
+      "sha256": "6dd70d7104df19c4a980eca7ca244ece9a8c611e93ace33db5df430f5806c09b",
+      "durationSeconds": 19.32,
+      "segments": 1,
+      "elapsedMs": 25536.800000000047,
+      "afterAudioMs": 4005,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4486.199999999953
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 21530.899999999907,
+          "fromFileEndMs": -0.9000000001396984,
+          "afterSegmentFinalizedMs": 4498,
+          "segmentDurationSeconds": 15.79109999999986
+        }
+      ],
+      "referenceWords": 33,
+      "wordErrors": 4,
+      "wer": 0.12121212121212122,
+      "wallMs": 25698.055510999984
+    },
+    {
+      "id": "1869",
+      "language": "pt",
+      "sha256": "783315e176d5599fbd46f3d696703558b8537b1028cb3cbdabde08a01a8124c0",
+      "durationSeconds": 14.4,
+      "segments": 1,
+      "elapsedMs": 22253.899999999907,
+      "afterAudioMs": 7849.600000000093,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4238.800000000047
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 19748.09999999986,
+          "fromFileEndMs": 5343.800000000047,
+          "afterSegmentFinalizedMs": 4250,
+          "segmentDurationSeconds": 14.58009999999986
+        }
+      ],
+      "referenceWords": 31,
+      "wordErrors": 3,
+      "wer": 0.0967741935483871,
+      "wallMs": 22396.581553000025
+    },
+    {
+      "id": "1987",
+      "language": "pt",
+      "sha256": "db729c64e6d8edccb87656edbab2e8c9cb7be1feb2e05e40f3243341c6e8e732",
+      "durationSeconds": 8.82,
+      "segments": 1,
+      "elapsedMs": 15681.100000000093,
+      "afterAudioMs": 6850.300000000047,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3932.399999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13177,
+          "fromFileEndMs": 4346.199999999953,
+          "afterSegmentFinalizedMs": 3942,
+          "segmentDurationSeconds": 8.360699999999953
+        }
+      ],
+      "referenceWords": 19,
+      "wordErrors": 2,
+      "wer": 0.10526315789473684,
+      "wallMs": 15757.500107000058
+    },
+    {
+      "id": "1989",
+      "language": "pt",
+      "sha256": "f2e15a1805150ab16748d3c5ae6fe3c56d51b0d278eaffd63043ce3dcd1a90cd",
+      "durationSeconds": 17.4,
+      "segments": 2,
+      "elapsedMs": 24396.600000000093,
+      "afterAudioMs": 4005.6999999999534,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3493.100000000093,
+        3214.8000000000466
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 11734.600000000093,
+          "fromFileEndMs": -8656.300000000047,
+          "afterSegmentFinalizedMs": 3498,
+          "segmentDurationSeconds": 6.319899999999907
+        },
+        {
+          "fromPlaybackStartMs": 20380.100000000093,
+          "fromFileEndMs": -10.800000000046566,
+          "afterSegmentFinalizedMs": 3229,
+          "segmentDurationSeconds": 5.416300000000047
+        }
+      ],
+      "referenceWords": 32,
+      "wordErrors": 20,
+      "wer": 0.625,
+      "wallMs": 24571.627395999967
+    },
+    {
+      "id": "1752",
+      "language": "pt",
+      "sha256": "4725da99905e04d60b6446ca68f68deb3b3108edecc99582da6bb006388bb7cb",
+      "durationSeconds": 14.4,
+      "segments": 1,
+      "elapsedMs": 22144.5,
+      "afterAudioMs": 4004,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4088.6999999999534
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 18140.199999999953,
+          "fromFileEndMs": -0.30000000004656613,
+          "afterSegmentFinalizedMs": 4106,
+          "segmentDurationSeconds": 12.49
+        }
+      ],
+      "referenceWords": 20,
+      "wordErrors": 3,
+      "wer": 0.15,
+      "wallMs": 22265.138986999984
+    },
+    {
+      "id": "1987",
+      "language": "fr",
+      "sha256": "c834367fd212902124bdd0e0f6c1f16b5561af6386600f145e5aec50008b298d",
+      "durationSeconds": 10.2,
+      "segments": 0,
+      "elapsedMs": 14210,
+      "afterAudioMs": 4005.8000000000466,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [],
+      "transcriptTiming": [],
+      "referenceWords": 20,
+      "wordErrors": 20,
+      "wer": 1,
+      "wallMs": 14312.230819000048
+    },
+    {
+      "id": "1690",
+      "language": "fr",
+      "sha256": "9b9450e1cb9ea3badb2223f726adabb754cd6ff2278b9fc4dc2ad86c73791db7",
+      "durationSeconds": 23.4,
+      "segments": 1,
+      "elapsedMs": 28401,
+      "afterAudioMs": 4005.0999999998603,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        5156.899999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 24394.300000000047,
+          "fromFileEndMs": -1.6000000000931323,
+          "afterSegmentFinalizedMs": 5171,
+          "segmentDurationSeconds": 16.07040000000014
+        }
+      ],
+      "referenceWords": 63,
+      "wordErrors": 13,
+      "wer": 0.20634920634920634,
+      "wallMs": 28638.674387000035
+    },
+    {
+      "id": "1857",
+      "language": "fr",
+      "sha256": "05ccf3ccc2ab4b72d056c3f02e3ffcf6ea0f37b1c42bea5c35789c85291fbdc5",
+      "durationSeconds": 8.28,
+      "segments": 1,
+      "elapsedMs": 15229.800000000047,
+      "afterAudioMs": 6952.699999999953,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4157
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 12723.800000000047,
+          "fromFileEndMs": 4446.699999999953,
+          "afterSegmentFinalizedMs": 4162,
+          "segmentDurationSeconds": 7.5305
+        }
+      ],
+      "referenceWords": 26,
+      "wordErrors": 12,
+      "wer": 0.46153846153846156,
+      "wallMs": 15317.92781100003
+    },
+    {
+      "id": "1913",
+      "language": "fr",
+      "sha256": "fc42db1a8eb9339fa89be21f013b2e2ea231b3eb9b4af3bf82c7a3a1aae78b3b",
+      "durationSeconds": 10.2,
+      "segments": 1,
+      "elapsedMs": 17538.200000000186,
+      "afterAudioMs": 7339,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4067.1999999999534
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15028.300000000047,
+          "fromFileEndMs": 4829.09999999986,
+          "afterSegmentFinalizedMs": 4075,
+          "segmentDurationSeconds": 10.680199999999953
+        }
+      ],
+      "referenceWords": 26,
+      "wordErrors": 18,
+      "wer": 0.6923076923076923,
+      "wallMs": 17652.26137199998
+    },
+    {
+      "id": "2004",
+      "language": "fr",
+      "sha256": "315a3fc3328acea267098f2cbc0cfa5dccee6e125c6861c229335f9b476cb4b9",
+      "durationSeconds": 8.34,
+      "segments": 1,
+      "elapsedMs": 15723.100000000093,
+      "afterAudioMs": 7379.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3904.3000000000466
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13217.5,
+          "fromFileEndMs": 4873.899999999907,
+          "afterSegmentFinalizedMs": 3910,
+          "segmentDurationSeconds": 9.09959999999986
+        }
+      ],
+      "referenceWords": 26,
+      "wordErrors": 10,
+      "wer": 0.38461538461538464,
+      "wallMs": 15795.048337000073
+    },
+    {
+      "id": "1853",
+      "language": "fr",
+      "sha256": "bbd0709fac97a44791bceecac6d7e9ebf799625bbe62f13658d5634c7a8ddc2e",
+      "durationSeconds": 7.2,
+      "segments": 1,
+      "elapsedMs": 13510.700000000186,
+      "afterAudioMs": 6310.100000000093,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3643
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 11003.90000000014,
+          "fromFileEndMs": 3803.3000000000466,
+          "afterSegmentFinalizedMs": 3649,
+          "segmentDurationSeconds": 6.0296000000000936
+        }
+      ],
+      "referenceWords": 18,
+      "wordErrors": 3,
+      "wer": 0.16666666666666666,
+      "wallMs": 13578.172445000033
+    },
+    {
+      "id": "1929",
+      "language": "fr",
+      "sha256": "f149d230427496afa3223808edee58e64316f2bd3d879ad9c962b12d2f0bf9a3",
+      "durationSeconds": 8.4,
+      "segments": 1,
+      "elapsedMs": 15245.399999999907,
+      "afterAudioMs": 6844.399999999907,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3841
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 12740.800000000047,
+          "fromFileEndMs": 4339.800000000047,
+          "afterSegmentFinalizedMs": 3845,
+          "segmentDurationSeconds": 7.7095
+        }
+      ],
+      "referenceWords": 28,
+      "wordErrors": 12,
+      "wer": 0.42857142857142855,
+      "wallMs": 15329.166637999937
+    },
+    {
+      "id": "1980",
+      "language": "fr",
+      "sha256": "7ec432adcd9dc8b56c41238f16fd11ec3acd93a9fd8c4b5d14a567e59aa9e7c3",
+      "durationSeconds": 11.64,
+      "segments": 1,
+      "elapsedMs": 18740.600000000093,
+      "afterAudioMs": 4005.1999999999534,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3927.8000000000466
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 14734.90000000014,
+          "fromFileEndMs": -0.5,
+          "afterSegmentFinalizedMs": 3936,
+          "segmentDurationSeconds": 8.920300000000047
+        }
+      ],
+      "referenceWords": 25,
+      "wordErrors": 10,
+      "wer": 0.4,
+      "wallMs": 18874.104024
+    },
+    {
+      "id": "1696",
+      "language": "fr",
+      "sha256": "b9de46d46d5204457de15fb7a7dec50bb2e6d1f6353a871e238efcbcb0da57e6",
+      "durationSeconds": 7.68,
+      "segments": 1,
+      "elapsedMs": 14812.399999999907,
+      "afterAudioMs": 7141.399999999907,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3884.399999999907
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 12304.799999999814,
+          "fromFileEndMs": 4633.799999999814,
+          "afterSegmentFinalizedMs": 3889,
+          "segmentDurationSeconds": 8.079600000000093
+        }
+      ],
+      "referenceWords": 26,
+      "wordErrors": 7,
+      "wer": 0.2692307692307692,
+      "wallMs": 14890.761419999995
+    },
+    {
+      "id": "1729",
+      "language": "fr",
+      "sha256": "6e9abd557045f80d61c388412c99e5bfb2989f3d77504db10ed2fcf430c65cda",
+      "durationSeconds": 14.82,
+      "segments": 1,
+      "elapsedMs": 18815.100000000093,
+      "afterAudioMs": 4005.6999999999534,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4166.299999999814
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 12289,
+          "fromFileEndMs": -2520.4000000001397,
+          "afterSegmentFinalizedMs": 4175,
+          "segmentDurationSeconds": 6.690300000000047
+        }
+      ],
+      "referenceWords": 48,
+      "wordErrors": 34,
+      "wer": 0.7083333333333334,
+      "wallMs": 18969.109637000016
+    },
+    {
+      "id": "1787",
+      "language": "it",
+      "sha256": "65e5fc8ce454bf33767fb2aa2f85f7c1b4409ec55579c79824a325d33480d374",
+      "durationSeconds": 11.52,
+      "segments": 1,
+      "elapsedMs": 18901.29999999999,
+      "afterAudioMs": 7391.799999999988,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4693
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 16384.899999999994,
+          "fromFileEndMs": 4875.399999999994,
+          "afterSegmentFinalizedMs": 4709,
+          "segmentDurationSeconds": 9.939899999999994
+        }
+      ],
+      "referenceWords": 24,
+      "wordErrors": 7,
+      "wer": 0.2916666666666667,
+      "wallMs": 18988.187537000005
+    },
+    {
+      "id": "1883",
+      "language": "it",
+      "sha256": "15bed091c6279bacdfe9202fbd5060149bce0f08bf1f4b7a7550c89831211780",
+      "durationSeconds": 16.08,
+      "segments": 1,
+      "elapsedMs": 23338.600000000006,
+      "afterAudioMs": 4008.9000000000233,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4392.099999999977
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 19328.699999999983,
+          "fromFileEndMs": -1,
+          "afterSegmentFinalizedMs": 4405,
+          "segmentDurationSeconds": 13.471
+        }
+      ],
+      "referenceWords": 31,
+      "wordErrors": 3,
+      "wer": 0.0967741935483871,
+      "wallMs": 23473.784801
+    },
+    {
+      "id": "1849",
+      "language": "it",
+      "sha256": "7c9a0fb7bd7faa6bc6e37ef9c8313c15b16f9fb20f7b40b0fd7046a9ac907d93",
+      "durationSeconds": 11.4,
+      "segments": 1,
+      "elapsedMs": 18340.20000000001,
+      "afterAudioMs": 6941.400000000023,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4172.600000000035
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15836.900000000023,
+          "fromFileEndMs": 4438.100000000035,
+          "afterSegmentFinalizedMs": 4192,
+          "segmentDurationSeconds": 10.500500000000029
+        }
+      ],
+      "referenceWords": 24,
+      "wordErrors": 2,
+      "wer": 0.08333333333333333,
+      "wallMs": 18435.728805000006
+    },
+    {
+      "id": "1814",
+      "language": "it",
+      "sha256": "24d8b5e731e96139eff13be427a541389c4c9349a9be687eab9930c5ca133f1c",
+      "durationSeconds": 11.28,
+      "segments": 1,
+      "elapsedMs": 18719.600000000035,
+      "afterAudioMs": 7439,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4421.099999999977
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 16214.200000000012,
+          "fromFileEndMs": 4933.599999999977,
+          "afterSegmentFinalizedMs": 4437,
+          "segmentDurationSeconds": 10.870200000000011
+        }
+      ],
+      "referenceWords": 29,
+      "wordErrors": 7,
+      "wer": 0.2413793103448276,
+      "wallMs": 18814.398776000016
+    },
+    {
+      "id": "1987",
+      "language": "it",
+      "sha256": "5672391e9d06efa5d7c46adb35494575d2dc39b836abba7ea120953aab660757",
+      "durationSeconds": 7.08,
+      "segments": 1,
+      "elapsedMs": 13702.200000000012,
+      "afterAudioMs": 6630.299999999988,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3714.7000000000116
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 11198.700000000012,
+          "fromFileEndMs": 4126.799999999988,
+          "afterSegmentFinalizedMs": 3720,
+          "segmentDurationSeconds": 6.500100000000035
+        }
+      ],
+      "referenceWords": 16,
+      "wordErrors": 2,
+      "wer": 0.125,
+      "wallMs": 13768.757325000013
+    },
+    {
+      "id": "1974",
+      "language": "it",
+      "sha256": "5a1ba84d97b4bc24bff172a5cb9c8416a1acc3c816aa2967c1d435236a6fcf9c",
+      "durationSeconds": 12,
+      "segments": 1,
+      "elapsedMs": 17155.70000000001,
+      "afterAudioMs": 4003.399999999965,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3768.0999999999767
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13151.700000000012,
+          "fromFileEndMs": -0.6000000000349246,
+          "afterSegmentFinalizedMs": 3774,
+          "segmentDurationSeconds": 6.499700000000011
+        }
+      ],
+      "referenceWords": 15,
+      "wordErrors": 4,
+      "wer": 0.26666666666666666,
+      "wallMs": 17251.38511600002
+    },
+    {
+      "id": "1849",
+      "language": "it",
+      "sha256": "3204509de9931b6ee1a364ba9592212dc1e0f474ab7e7ca208899f694ebd9f76",
+      "durationSeconds": 14.34,
+      "segments": 1,
+      "elapsedMs": 20723.400000000023,
+      "afterAudioMs": 4005.9000000000233,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4145.900000000023
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 16715.900000000023,
+          "fromFileEndMs": -1.599999999976717,
+          "afterSegmentFinalizedMs": 4154,
+          "segmentDurationSeconds": 10.210200000000011
+        }
+      ],
+      "referenceWords": 24,
+      "wordErrors": 7,
+      "wer": 0.2916666666666667,
+      "wallMs": 20898.829977000016
+    },
+    {
+      "id": "1671",
+      "language": "it",
+      "sha256": "3fa3997080051e6e7a880b44e0512cdc57bcc2f8dea6400e0ffc7677c2845dd1",
+      "durationSeconds": 17.88,
+      "segments": 1,
+      "elapsedMs": 25397.20000000001,
+      "afterAudioMs": 4004.7000000000116,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4528.300000000047
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 21390.70000000001,
+          "fromFileEndMs": -1.7999999999883585,
+          "afterSegmentFinalizedMs": 4539,
+          "segmentDurationSeconds": 14.9505
+        }
+      ],
+      "referenceWords": 30,
+      "wordErrors": 3,
+      "wer": 0.1,
+      "wallMs": 25551.033566
+    },
+    {
+      "id": "1830",
+      "language": "it",
+      "sha256": "bb0021cbc9d24620a561a9b893b6a03b8ba759b64b2485eb55f21180d8ee6cd9",
+      "durationSeconds": 11.88,
+      "segments": 1,
+      "elapsedMs": 19813.100000000035,
+      "afterAudioMs": 4004.7999999999884,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4106.699999999953
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15808,
+          "fromFileEndMs": -0.30000000004656613,
+          "afterSegmentFinalizedMs": 4115,
+          "segmentDurationSeconds": 10.411299999999988
+        }
+      ],
+      "referenceWords": 23,
+      "wordErrors": 4,
+      "wer": 0.17391304347826086,
+      "wallMs": 19919.448473000026
+    },
+    {
+      "id": "1739",
+      "language": "it",
+      "sha256": "e95f675f6fce4b07c19b29f3ba9810d9c4c9e1e6bf22d005fbf60cb1b119e652",
+      "durationSeconds": 12.12,
+      "segments": 1,
+      "elapsedMs": 18669.29999999999,
+      "afterAudioMs": 4004.2999999999884,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3942.1999999999534
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 14664.700000000012,
+          "fromFileEndMs": -0.40000000002328306,
+          "afterSegmentFinalizedMs": 3952,
+          "segmentDurationSeconds": 9.190200000000011
+        }
+      ],
+      "referenceWords": 19,
+      "wordErrors": 5,
+      "wer": 0.2631578947368421,
+      "wallMs": 18773.101858999988
+    },
+    {
+      "id": "2003",
+      "language": "de",
+      "sha256": "1603ed8fcea31a7f32f51d137eaa3516d15aca947898b81a136f4a9732f08ad2",
+      "durationSeconds": 17.94,
+      "segments": 1,
+      "elapsedMs": 22882.399999999965,
+      "afterAudioMs": 4005.2999999999884,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3899.899999999965
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 18873.699999999953,
+          "fromFileEndMs": -3.400000000023283,
+          "afterSegmentFinalizedMs": 3908,
+          "segmentDurationSeconds": 10.499700000000011
+        }
+      ],
+      "referenceWords": 18,
+      "wordErrors": 5,
+      "wer": 0.2777777777777778,
+      "wallMs": 23084.822131999972
+    },
+    {
+      "id": "1738",
+      "language": "de",
+      "sha256": "90d0470adf728783e98cc8dddd51e2c2cbf0d6bf360da65f7d2ac5c3e65876aa",
+      "durationSeconds": 11.16,
+      "segments": 1,
+      "elapsedMs": 17861.29999999999,
+      "afterAudioMs": 4003.7000000000116,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3847
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13857.099999999977,
+          "fromFileEndMs": -0.5,
+          "afterSegmentFinalizedMs": 3859,
+          "segmentDurationSeconds": 7.71
+        }
+      ],
+      "referenceWords": 21,
+      "wordErrors": 4,
+      "wer": 0.19047619047619047,
+      "wallMs": 17960.669784000027
+    },
+    {
+      "id": "1849",
+      "language": "de",
+      "sha256": "13041e21e6a44d30da9595905fbb4367056191a513245b84e64a13449c8d08ea",
+      "durationSeconds": 12.42,
+      "segments": 1,
+      "elapsedMs": 19771.099999999977,
+      "afterAudioMs": 7347.899999999965,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4339
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 17266.599999999977,
+          "fromFileEndMs": 4843.399999999965,
+          "afterSegmentFinalizedMs": 4347,
+          "segmentDurationSeconds": 11.520599999999977
+        }
+      ],
+      "referenceWords": 23,
+      "wordErrors": 6,
+      "wer": 0.2608695652173913,
+      "wallMs": 19887.82884600002
+    },
+    {
+      "id": "1683",
+      "language": "de",
+      "sha256": "fda294888110e8bc13a0e468033a21f3b0f2f6a6e7efe40c32583c4760a58f0e",
+      "durationSeconds": 10.68,
+      "segments": 1,
+      "elapsedMs": 17877.5,
+      "afterAudioMs": 7206.200000000012,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4296.599999999977
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 15372.299999999988,
+          "fromFileEndMs": 4701,
+          "afterSegmentFinalizedMs": 4304,
+          "segmentDurationSeconds": 10.680699999999954
+        }
+      ],
+      "referenceWords": 31,
+      "wordErrors": 3,
+      "wer": 0.0967741935483871,
+      "wallMs": 17966.497467999987
+    },
+    {
+      "id": "1739",
+      "language": "de",
+      "sha256": "8859c90aaeeb54915cc3a7d0010aba564f996f1bc6f393f184a06825d0940090",
+      "durationSeconds": 9.9,
+      "segments": 1,
+      "elapsedMs": 17230.900000000023,
+      "afterAudioMs": 4005.0999999999767,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3925
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 13225,
+          "fromFileEndMs": -0.8000000000465661,
+          "afterSegmentFinalizedMs": 3935,
+          "segmentDurationSeconds": 7.620200000000012
+        }
+      ],
+      "referenceWords": 21,
+      "wordErrors": 1,
+      "wer": 0.047619047619047616,
+      "wallMs": 17317.442885000026
+    },
+    {
+      "id": "1796",
+      "language": "de",
+      "sha256": "4dba8160f102695aa4f5b5407241037e9d91bb6febd1854e7cda499e953abb7a",
+      "durationSeconds": 8.4,
+      "segments": 1,
+      "elapsedMs": 15158.100000000035,
+      "afterAudioMs": 6749.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3858.9000000000233
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 12652.600000000035,
+          "fromFileEndMs": 4244,
+          "afterSegmentFinalizedMs": 3869,
+          "segmentDurationSeconds": 7.250299999999989
+        }
+      ],
+      "referenceWords": 16,
+      "wordErrors": 4,
+      "wer": 0.25,
+      "wallMs": 15238.056331
+    },
+    {
+      "id": "1990",
+      "language": "de",
+      "sha256": "fd254f62c724d0db0c1e0d288dbe121a4770ecb5b5547fad91d28a967d454499",
+      "durationSeconds": 12.96,
+      "segments": 1,
+      "elapsedMs": 20631.099999999977,
+      "afterAudioMs": 7666.399999999907,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4662.699999999953
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 18126,
+          "fromFileEndMs": 5161.29999999993,
+          "afterSegmentFinalizedMs": 4676,
+          "segmentDurationSeconds": 13.099900000000023
+        }
+      ],
+      "referenceWords": 34,
+      "wordErrors": 8,
+      "wer": 0.23529411764705882,
+      "wallMs": 20774.516966999974
+    },
+    {
+      "id": "1721",
+      "language": "de",
+      "sha256": "a7612cced65c81b0e67b7e4fd9fea1a6009d172f89fa30c2fd7beac519357476",
+      "durationSeconds": 19.68,
+      "segments": 1,
+      "elapsedMs": 25306.699999999953,
+      "afterAudioMs": 4004.5,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3937.29999999993
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 21301.099999999977,
+          "fromFileEndMs": -1.099999999976717,
+          "afterSegmentFinalizedMs": 3948,
+          "segmentDurationSeconds": 13.47070000000007
+        }
+      ],
+      "referenceWords": 18,
+      "wordErrors": 3,
+      "wer": 0.16666666666666666,
+      "wallMs": 25469.686176999996
+    },
+    {
+      "id": "1884",
+      "language": "de",
+      "sha256": "adf91db1187ebac0228f3cabe0be4f18c47c34702a8027793462e5f8485be7dc",
+      "durationSeconds": 11.04,
+      "segments": 1,
+      "elapsedMs": 18515.400000000023,
+      "afterAudioMs": 4004.5999999999767,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        3905.20000000007
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 14510.20000000007,
+          "fromFileEndMs": -0.5999999999767169,
+          "afterSegmentFinalizedMs": 3916,
+          "segmentDurationSeconds": 8.729300000000046
+        }
+      ],
+      "referenceWords": 19,
+      "wordErrors": 4,
+      "wer": 0.21052631578947367,
+      "wallMs": 18636.09291899996
+    },
+    {
+      "id": "1852",
+      "language": "de",
+      "sha256": "88d8a8d3835f4914c5f05d5c16cc1e0d5bb6a431e3385cfd8ec83f56f322f981",
+      "durationSeconds": 43.38,
+      "segments": 2,
+      "elapsedMs": 47380.59999999998,
+      "afterAudioMs": 4004,
+      "timedOut": false,
+      "status": "listening",
+      "inferenceMs": [
+        4079.5,
+        3526.0999999999767,
+        3142.4000000000233
+      ],
+      "transcriptTiming": [
+        {
+          "fromPlaybackStartMs": 24493.400000000023,
+          "fromFileEndMs": -18883.199999999953,
+          "afterSegmentFinalizedMs": 4089,
+          "segmentDurationSeconds": 16.070699999999952
+        },
+        {
+          "fromPlaybackStartMs": 38617.69999999995,
+          "fromFileEndMs": -4758.900000000023,
+          "afterSegmentFinalizedMs": 3544,
+          "segmentDurationSeconds": 10.579599999999976
+        }
+      ],
+      "referenceWords": 44,
+      "wordErrors": 16,
+      "wer": 0.36363636363636365,
+      "wallMs": 47845.37267900002
+    }
+  ],
+  "reportSha256": "78204631b16a789742637146ced51a43ccdce0977db958414a7e8a47aa3f48c0",
+  "manifestSha256": "7bfab72ab1e40b619d97e95895cd2f8b289457c690c0c1b9d5db8b84cd8fbe32",
+  "uniqueClips": 60,
+  "totalAudioSeconds": 733.4,
+  "wordErrors": 473,
+  "referenceWords": 1493,
+  "wer": 0.31681178834561285,
+  "testedSourceCommit": "4768011e15c077691da9700218c8e5eacec607aa",
+  "repeatOfReportSha256": "26ab133ec861a4efbc6f33fbc25fa16d4ccad032226989f6822c3cfce6a3f4f8",
+  "independentNewClips": 0,
+  "statisticsMethod": "Median over completed processing-to-listening intervals; p95 is nearest rank ceil(0.95*n); milliseconds. Denominator is intervals, not clips or speakers.",
+  "timing": {
+    "es": {
+      "clips": 10,
+      "clipsWithNoTranscript": 0,
+      "completedInference": {
+        "count": 10,
+        "medianMs": 3975.29999999993,
+        "p95Ms": 4758.199999999953,
+        "minimumMs": 3393.1999999999534,
+        "maximumMs": 4758.199999999953
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 10,
+        "medianMs": 3986.0,
+        "p95Ms": 4779,
+        "minimumMs": 3397,
+        "maximumMs": 4779
+      }
+    },
+    "en": {
+      "clips": 10,
+      "clipsWithNoTranscript": 6,
+      "completedInference": {
+        "count": 4,
+        "medianMs": 3639.100000000093,
+        "p95Ms": 3712.0999999998603,
+        "minimumMs": 3147.4000000001397,
+        "maximumMs": 3712.0999999998603
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 4,
+        "medianMs": 3654.5,
+        "p95Ms": 3719,
+        "minimumMs": 3155,
+        "maximumMs": 3719
+      }
+    },
+    "pt": {
+      "clips": 10,
+      "clipsWithNoTranscript": 0,
+      "completedInference": {
+        "count": 11,
+        "medianMs": 4088.6999999999534,
+        "p95Ms": 4494.199999999953,
+        "minimumMs": 3214.8000000000466,
+        "maximumMs": 4494.199999999953
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 11,
+        "medianMs": 4105,
+        "p95Ms": 4506,
+        "minimumMs": 3229,
+        "maximumMs": 4506
+      }
+    },
+    "fr": {
+      "clips": 10,
+      "clipsWithNoTranscript": 1,
+      "completedInference": {
+        "count": 9,
+        "medianMs": 3927.8000000000466,
+        "p95Ms": 5156.899999999907,
+        "minimumMs": 3643,
+        "maximumMs": 5156.899999999907
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 9,
+        "medianMs": 3936,
+        "p95Ms": 5171,
+        "minimumMs": 3649,
+        "maximumMs": 5171
+      }
+    },
+    "it": {
+      "clips": 10,
+      "clipsWithNoTranscript": 0,
+      "completedInference": {
+        "count": 10,
+        "medianMs": 4159.250000000029,
+        "p95Ms": 4693,
+        "minimumMs": 3714.7000000000116,
+        "maximumMs": 4693
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 10,
+        "medianMs": 4173.0,
+        "p95Ms": 4709,
+        "minimumMs": 3720,
+        "maximumMs": 4709
+      }
+    },
+    "de": {
+      "clips": 10,
+      "clipsWithNoTranscript": 0,
+      "completedInference": {
+        "count": 12,
+        "medianMs": 3915.100000000035,
+        "p95Ms": 4662.699999999953,
+        "minimumMs": 3142.4000000000233,
+        "maximumMs": 4662.699999999953
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 11,
+        "medianMs": 3935,
+        "p95Ms": 4676,
+        "minimumMs": 3544,
+        "maximumMs": 4676
+      }
+    },
+    "all": {
+      "clips": 60,
+      "clipsWithNoTranscript": 7,
+      "completedInference": {
+        "count": 56,
+        "medianMs": 3938.499999999942,
+        "p95Ms": 4693,
+        "minimumMs": 3142.4000000000233,
+        "maximumMs": 5156.899999999907
+      },
+      "transcriptDeliveryAfterSegmentFinalized": {
+        "count": 55,
+        "medianMs": 3948,
+        "p95Ms": 4709,
+        "minimumMs": 3155,
+        "maximumMs": 5171
+      }
+    }
+  },
+  "limits": [
+    "Same 60 source recordings as the first pilot; this is a timing repeat, not 120 independent clips or speakers.",
+    "Shared CPU environment with Chromium 141 and WASM Whisper Base q8; no physical microphone, AGC, noise suppression or echo cancellation.",
+    "Seven files yielded no transcript. No transcript latency is imputed for them. One completed inference interval in German yielded no transcript.",
+    "processing/listening callbacks measure observed pipeline time, including synchronous inference on this runtime; not isolated GPU/CPU kernel timing.",
+    "fromFileEndMs is relative to delivery of AudioBufferSourceNode.onended. Main-thread inference can delay that callback, so this is not acoustic end-of-speech latency.",
+    "afterAudioMs contains an intentional >=4-second settling wait and is not inference latency.",
+    "The run resumed with 40 verified prefix rows; browser version and speech-fallback.js SHA-256 match. Hardware allocation and upstream resolve/main model revision are not certified identical.",
+    "Low sample counts; p95 for each language is its maximum observed interval. No claim of population or device performance.",
+    "WER is word weighted, not a mean of clip percentages. Repeat variability is reported separately from the original baseline; no model or VAD tuning was performed."
+  ]
+}

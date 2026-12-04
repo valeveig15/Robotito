@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "kind": "robotito-p03-evidence-readiness",
+  "manifestIntegrityPreflightPassed": true,
+  "mediaDecodedByThisAudit": false,
+  "corpus": {
+    "clips": 600,
+    "sessions": 0,
+    "reviewedSessions": 0,
+    "draftSessions": 0,
+    "declaredSourceGroups": 487,
+    "ungroupedRecordings": 0,
+    "recordingsBySplit": {
+      "unspecified": 0,
+      "development": 360,
+      "validation": 120,
+      "test": 120
+    },
+    "byDevice": {
+      "unspecified": 600,
+      "phone": 0,
+      "tablet": 0,
+      "built-in": 0,
+      "headset": 0,
+      "usb": 0,
+      "recorder": 0,
+      "other": 0
+    },
+    "allSessionsEligibleForEvaluation": true
+  },
+  "perHumanEvent": {
+    "clap": {
+      "annotatedEvents": 0,
+      "draftAnnotatedEvents": 0,
+      "positiveClips": 40,
+      "reviewedNegativeSessions": 0,
+      "declaredDistinctPositiveSourceGroups": 33,
+      "declaredDistinctPureNegativeSourceGroups": 0,
+      "positiveSourceGroupsBySplit": {
+        "unspecified": 0,
+        "development": 18,
+        "validation": 7,
+        "test": 8
+      },
+      "positiveSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "positiveSourceGroupsByDevice": {
+        "unspecified": 33,
+        "phone": 0,
+        "tablet": 0,
+        "built-in": 0,
+        "headset": 0,
+        "usb": 0,
+        "recorder": 0,
+        "other": 0
+      },
+      "pureNegativeSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "environmentClassesWithEvidence": 0,
+      "deviceClassesWithEvidence": 0,
+      "prospectiveCalibrationGaps": [
+        "no-declared-pure-negative-source",
+        "insufficient-declared-environment-diversity",
+        "insufficient-declared-device-diversity"
+      ]
+    },
+    "laugh": {
+      "annotatedEvents": 0,
+      "draftAnnotatedEvents": 0,
+      "positiveClips": 40,
+      "reviewedNegativeSessions": 0,
+      "declaredDistinctPositiveSourceGroups": 36,
+      "declaredDistinctPureNegativeSourceGroups": 0,
+      "positiveSourceGroupsBySplit": {
+        "unspecified": 0,
+        "development": 22,
+        "validation": 8,
+        "test": 6
+      },
+      "positiveSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "positiveSourceGroupsByDevice": {
+        "unspecified": 36,
+        "phone": 0,
+        "tablet": 0,
+        "built-in": 0,
+        "headset": 0,
+        "usb": 0,
+        "recorder": 0,
+        "other": 0
+      },
+      "pureNegativeSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "environmentClassesWithEvidence": 0,
+      "deviceClassesWithEvidence": 0,
+      "prospectiveCalibrationGaps": [
+        "no-declared-pure-negative-source",
+        "insufficient-declared-environment-diversity",
+        "insufficient-declared-device-diversity"
+      ]
+    },
+    "cry": {
+      "annotatedEvents": 0,
+      "draftAnnotatedEvents": 0,
+      "positiveClips": 40,
+      "reviewedNegativeSessions": 0,
+      "declaredDistinctPositiveSourceGroups": 18,
+      "declaredDistinctPureNegativeSourceGroups": 0,
+      "positiveSourceGroupsBySplit": {
+        "unspecified": 0,
+        "development": 13,
+        "validation": 3,
+        "test": 2
+      },
+      "positiveSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "positiveSourceGroupsByDevice": {
+        "unspecified": 18,
+        "phone": 0,
+        "tablet": 0,
+        "built-in": 0,
+        "headset": 0,
+        "usb": 0,
+        "recorder": 0,
+        "other": 0
+      },
+      "pureNegativeSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "environmentClassesWithEvidence": 0,
+      "deviceClassesWithEvidence": 0,
+      "prospectiveCalibrationGaps": [
+        "no-declared-pure-negative-source",
+        "insufficient-declared-environment-diversity",
+        "insufficient-declared-device-diversity"
+      ]
+    },
+    "cough": {
+      "annotatedEvents": 0,
+      "draftAnnotatedEvents": 0,
+      "positiveClips": 40,
+      "reviewedNegativeSessions": 0,
+      "declaredDistinctPositiveSourceGroups": 39,
+      "declaredDistinctPureNegativeSourceGroups": 0,
+      "positiveSourceGroupsBySplit": {
+        "unspecified": 0,
+        "development": 24,
+        "validation": 7,
+        "test": 8
+      },
+      "positiveSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "positiveSourceGroupsByDevice": {
+        "unspecified": 39,
+        "phone": 0,
+        "tablet": 0,
+        "built-in": 0,
+        "headset": 0,
+        "usb": 0,
+        "recorder": 0,
+        "other": 0
+      },
+      "pureNegativeSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "environmentClassesWithEvidence": 0,
+      "deviceClassesWithEvidence": 0,
+      "prospectiveCalibrationGaps": [
+        "no-declared-pure-negative-source",
+        "insufficient-declared-environment-diversity",
+        "insufficient-declared-device-diversity"
+      ]
+    },
+    "sneeze": {
+      "annotatedEvents": 0,
+      "draftAnnotatedEvents": 0,
+      "positiveClips": 40,
+      "reviewedNegativeSessions": 0,
+      "declaredDistinctPositiveSourceGroups": 40,
+      "declaredDistinctPureNegativeSourceGroups": 0,
+      "positiveSourceGroupsBySplit": {
+        "unspecified": 0,
+        "development": 24,
+        "validation": 8,
+        "test": 8
+      },
+      "positiveSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "positiveSourceGroupsByDevice": {
+        "unspecified": 40,
+        "phone": 0,
+        "tablet": 0,
+        "built-in": 0,
+        "headset": 0,
+        "usb": 0,
+        "recorder": 0,
+        "other": 0
+      },
+      "pureNegativeSourceGroupsByEnvironment": {
+        "quiet": 0,
+        "conversation": 0,
+        "tv-music": 0,
+        "street": 0,
+        "other": 0,
+        "unspecified": 0
+      },
+      "environmentClassesWithEvidence": 0,
+      "deviceClassesWithEvidence": 0,
+      "prospectiveCalibrationGaps": [
+        "no-declared-pure-negative-source",
+        "insufficient-declared-environment-diversity",
+        "insufficient-declared-device-diversity"
+      ]
+    }
+  },
+  "fieldChecks": {
+    "count": 0,
+    "stoppedWithNoAudioExport": 0,
+    "trialsWithNumericInput": 0,
+    "voluntarilyMarkedInput": 0,
+    "manuallyCheckedMute": 0,
+    "manuallyCheckedDisconnect": 0,
+    "byDevice": {
+      "unspecified": 0,
+      "phone": 0,
+      "tablet": 0,
+      "built-in": 0,
+      "headset": 0,
+      "usb": 0,
+      "recorder": 0,
+      "other": 0
+    },
+    "reportsAreSelfDeclared": true,
+    "hardwareIndependentlyVerified": false
+  },
+  "evidenceStatus": {
+    "realHumanRecordingQualityIndependentlyVerified": false,
+    "manualAnnotationQualityIndependentlyVerified": false,
+    "declaredSourceIndependenceIndependentlyVerified": false,
+    "actualAvatarReactionLatencyVerified": false,
+    "actualDeployedFalseAlarmsMeasured": false,
+    "safelyCalibratedThresholdsApproved": false,
+    "automaticHumanReactionsApproved": false,
+    "p03VerifiedComplete": false
+  },
+  "nextExternalEvidence": [
+    "Obtain authorized diverse real human audio and have independent reviewers audit event labels and negatives",
+    "Audit independent recording-source provenance and reserve untouched test groups",
+    "Measure confusion, negative listening hours and uncertainty on real holdout audio",
+    "Run field checks with physical microphones and verify privacy, permission, mute and disconnect behavior",
+    "Measure actual deployed avatar reaction latency and false reactions prospectively",
+    "Review thresholds, residual risks and user consent before any explicit approval"
+  ]
+}

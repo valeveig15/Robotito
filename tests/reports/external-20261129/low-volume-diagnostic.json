@@ -1,0 +1,115 @@
+{
+  "method": "FFmpeg decoded original public clips; 85.3 ms RMS frames; no model or threshold changes",
+  "rows": [
+    {
+      "lang": "en",
+      "id": "1904",
+      "sha256": "33aca50159ec2e3cbcc894eb26faa916d6badb1b49fb75994973561540a7f012",
+      "empty": false,
+      "maxFrameRMS": 0.011759925347892969,
+      "framesAbove009": 4,
+      "frames": 124,
+      "wer": 0.7368421052631579
+    },
+    {
+      "lang": "en",
+      "id": "1675",
+      "sha256": "7603cae3294309ef70d234180cefccc3b13865ee525262228a636069b9b62841",
+      "empty": false,
+      "maxFrameRMS": 0.18569436046472043,
+      "framesAbove009": 86,
+      "frames": 103,
+      "wer": 0.2857142857142857
+    },
+    {
+      "lang": "en",
+      "id": "1950",
+      "sha256": "260bdd1a15e1d35bcc5d91667516ca3bc659285e10f94872182715bcd7880398",
+      "empty": true,
+      "maxFrameRMS": 0.002354946791672723,
+      "framesAbove009": 0,
+      "frames": 135,
+      "wer": 1
+    },
+    {
+      "lang": "en",
+      "id": "1728",
+      "sha256": "b174be7730f0aab6a26762130b66f2125392b50550645727bd057d8479fb6219",
+      "empty": true,
+      "maxFrameRMS": 0.0016834743445392727,
+      "framesAbove009": 0,
+      "frames": 68,
+      "wer": 1
+    },
+    {
+      "lang": "en",
+      "id": "1972",
+      "sha256": "bfa2f3fb72a05cbcb7c0000a460435f2d0eedca7c5cc90f01aacc89127df7f63",
+      "empty": true,
+      "maxFrameRMS": 0.0014437896068715394,
+      "framesAbove009": 0,
+      "frames": 51,
+      "wer": 1
+    },
+    {
+      "lang": "en",
+      "id": "1938",
+      "sha256": "3802ffc3e69c66e0d2e66652015bff0c6b1b8498bfb8670623eb4e34bc9e008d",
+      "empty": false,
+      "maxFrameRMS": 0.2177892054479198,
+      "framesAbove009": 117,
+      "frames": 134,
+      "wer": 0
+    },
+    {
+      "lang": "en",
+      "id": "1876",
+      "sha256": "6b3081a29a5bb6fc6434e8525690edc26b23844841e119c916183f4ba1863372",
+      "empty": true,
+      "maxFrameRMS": 0.0037550104655978273,
+      "framesAbove009": 0,
+      "frames": 127,
+      "wer": 1
+    },
+    {
+      "lang": "en",
+      "id": "1914",
+      "sha256": "14c9f40d7087ed487823917a9bc1838a037d78d315a694f7ace632651c612a61",
+      "empty": true,
+      "maxFrameRMS": 0.0014246498156298627,
+      "framesAbove009": 0,
+      "frames": 82,
+      "wer": 1
+    },
+    {
+      "lang": "en",
+      "id": "1846",
+      "sha256": "8152d901627ad1bb88fee68b1f3adb706e33d2292bca02ef4d92465e2db4c84f",
+      "empty": false,
+      "maxFrameRMS": 0.1667334986170337,
+      "framesAbove009": 114,
+      "frames": 130,
+      "wer": 0.17391304347826086
+    },
+    {
+      "lang": "en",
+      "id": "1806",
+      "sha256": "9514bffb9e0bd3397f2cf90041eff51b87e68293335f7ff904515a19f8d416e3",
+      "empty": true,
+      "maxFrameRMS": 0.0021318714554192882,
+      "framesAbove009": 0,
+      "frames": 117,
+      "wer": 1
+    },
+    {
+      "lang": "fr",
+      "id": "1987",
+      "sha256": "c834367fd212902124bdd0e0f6c1f16b5561af6386600f145e5aec50008b298d",
+      "empty": true,
+      "maxFrameRMS": 0.002303938096062455,
+      "framesAbove009": 0,
+      "frames": 120,
+      "wer": 1
+    }
+  ]
+}

@@ -5,7 +5,7 @@ const source=fs.readFileSync(path.join(__dirname,"..","speech-fallback.js"),"utf
 const tick=async()=>{for(let i=0;i<12;i++)await Promise.resolve();};
 let checks=0;
 const eq=(a,b,why)=>{assert.deepEqual(a,b,why);checks++;};
-function fixture(){
+function fixture(gpu){
  const contexts=[],loads=[],statuses=[];
  const node=()=>({connect(){},disconnect(){this.disconnected=true;}});
  class AudioContext{
@@ -15,9 +15,9 @@ function fixture(){
   createGain(){const n={...node(),gain:{value:1}};this.nodes.push(n);return n;}
   close(){this.state="closed";return Promise.resolve();}
  }
- const sandbox={window:{AudioContext},navigator:{},Float32Array,performance:{now:()=>0},
+ const sandbox={window:{AudioContext},navigator:{gpu},Float32Array,performance:{now:()=>0},setTimeout,clearTimeout,
   MediaStream:class{},console:{warn(){}},
-  importModel:async()=>({env:{},pipeline:()=>new Promise((resolve,reject)=>loads.push({resolve,reject}))})};
+  importModel:async()=>({env:{},pipeline:(task,model,options)=>new Promise((resolve,reject)=>loads.push({resolve,reject,options}))})};
  vm.runInNewContext(source,sandbox);
  const api=sandbox.window.RobotitoLocalASR;
  const start=()=>api.start({stream:{getAudioTracks:()=>[{readyState:"live",enabled:true}]},
@@ -62,5 +62,18 @@ function fixture(){
  eq(await newer,true,"Only the latest start becomes ready");
  eq(replaced.statuses.filter(x=>x.kind==="listening").length,1,"Ready status is emitted by the latest start only");
  replaced.api.stop();
+ for(const [label,gpu,device] of [
+  ["API without adapter",{requestAdapter:async()=>null},"wasm"],
+  ["Adapter request rejected",{requestAdapter:async()=>{throw Error("GPU unavailable");}},"wasm"],
+  ["Real adapter available",{requestAdapter:async()=>({})},"webgpu"]
+ ]){
+  const probe=fixture(gpu),starting=probe.start();await tick();
+  eq(probe.loads[0]?.options.device,device,label+" selects a usable backend before loading ONNX");
+  probe.loads[0].resolve(async()=>({text:"ready"}));eq(await starting,true,label+" starts");probe.api.stop();
+ }
+ const stalled=fixture({requestAdapter:()=>new Promise(()=>{})}),waiting=stalled.start();
+ await new Promise(resolve=>setTimeout(resolve,1600));await tick();
+ eq(stalled.loads[0]?.options.device,"wasm","A stalled adapter request falls back within its real deadline");
+ stalled.loads[0].resolve(async()=>({text:"ready"}));eq(await waiting,true,"A stalled GPU cannot block ASR startup");stalled.api.stop();
  console.log("P04 local ASR resource/retry lifecycle:",checks,"checks");
 })().catch(error=>{console.error(error);process.exitCode=1;});

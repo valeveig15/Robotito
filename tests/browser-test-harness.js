@@ -5,6 +5,24 @@ const {hashSeed}=require("./generative-kit.js"),{writeEvidence}=require("./test-
 const root=path.resolve(__dirname,"..");
 const types={".html":"text/html",".js":"application/javascript",".css":"text/css",
   ".json":"application/json",".svg":"image/svg+xml",".png":"image/png",".wasm":"application/wasm"};
+async function waitForAsyncCondition(page,predicate,arg,{timeout=15000,polling=50}={}){
+  if(!Number.isFinite(timeout)||timeout<=0||!Number.isFinite(polling)||polling<=0)
+    throw Error("Invalid async polling deadline or interval");
+  // Playwright 1.56's waitForFunction treats a Promise as truthy before it
+  // resolves. Await each database read, including false results, explicitly.
+  let stopped=false,timer;
+  const poll=async()=>{
+    while(!stopped){
+      const result=await page.evaluate(predicate,arg);
+      if(stopped)return;
+      if(result)return result;
+      await new Promise(resolve=>setTimeout(resolve,polling));
+    }
+  };
+  try{return await Promise.race([poll(),new Promise((_,reject)=>{
+    timer=setTimeout(()=>{stopped=true;reject(Error("Async browser condition exceeded "+timeout+" ms"));},timeout);
+  })]);}finally{stopped=true;clearTimeout(timer);}
+}
 async function startServer(){
   const server=http.createServer((req,res)=>{
     let filename;
@@ -123,4 +141,4 @@ async function runBrowserTest(suite,run,{
   if(error)throw error;
   return report;
 }
-module.exports={startServer,runBrowserTest};
+module.exports={startServer,runBrowserTest,waitForAsyncCondition};

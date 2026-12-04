@@ -1,0 +1,42 @@
+name: Two-hour native class recording
+
+on:
+  pull_request:
+    branches: [main]
+    types: [labeled]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native-recording:
+    # Opt in once; unrelated documentation pushes must not restart two hours.
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'validate-two-hour-recording'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install chromium
+      - name: Install full audio decoder
+        timeout-minutes: 3
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Record for two real hours, reload offline and decode every sample
+        env:
+          ROBOTITO_SOAK_SECONDS: '7200'
+        run: npm run test:p12:soak
+      - name: Preserve measurements even if interrupted
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: two-hour-recording-evidence
+          path: test-results/p12-class-endurance*.json
+          if-no-files-found: error
+          retention-days: 30

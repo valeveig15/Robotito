@@ -2,6 +2,8 @@
 
 Actualización: 31 de octubre de 2026. Requisito: punto 03 de `Robotito_82_pedidos_completos-1.docx`.
 
+Evaluación adicional 29/11/2026: YAMNet real procesó 600 clips ESC-50, con 487 grupos de origen declarados y los cinco folds originales. La recuperación de positivos fue baja; no se cambiaron umbrales ni se aprobaron reacciones humanas. Se corrigió `door_wood_knock` en el preparador. [Resultados, licencia y límites](P01-P12-EXTERNAL-VALIDATION.md#sonidos-yamnet-real-sobre-esc-50).
+
 ## Comportamiento implementado
 
 - Detector de silencio, actividad vocal, música, ruido, impactos y candidatos de aplauso mediante características temporales y espectrales. Un golpe aislado no basta para aplaudir; bailar exige música sostenida y se detiene al perderla.

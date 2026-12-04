@@ -1,7 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
-const {runBrowserTest}=require("./browser-test-harness.js");
+const {runBrowserTest,waitForAsyncCondition}=require("./browser-test-harness.js");
 runBrowserTest("p07-encrypted-backup",async test=>{
  const {page,baseURL}=test;
  test.phase("p07-encrypted-backup");
@@ -91,8 +91,14 @@ runBrowserTest("p07-encrypted-backup",async test=>{
   window.confirm=()=>true;window.prompt=()=>"RESTAURAR";
  });
  await page.locator("#memoryBackupRestorePassword").fill(password);
- await page.locator("#memoryBackupFile").setInputFiles(saved);
- await page.waitForFunction(async()=>{
+ // Successful restore intentionally reloads. Reading a Blob in the outgoing
+ // WebKit document races navigation and fails with NotReadableError even when
+ // the committed bytes are intact. Require the new document before checking.
+ await Promise.all([
+  page.waitForEvent("domcontentloaded",{timeout:20000}),
+  page.locator("#memoryBackupFile").setInputFiles(saved)
+ ]);
+ await waitForAsyncCondition(page,async()=>{
   const store=window.ROBOTITO_STORE;
   return !!store?.getRecord&&!(await store.getRecord("p07-after-encrypted-export"))&&
    !!(await store.getRecord("p07-encrypted-memory"));
@@ -107,6 +113,6 @@ runBrowserTest("p07-encrypted-backup",async test=>{
  assert.deepEqual(test.report.pageErrors,[]);
  test.report.result={cryptoChecks:Object.keys(checks).length,encryptUI:true,
   wrongPasswordSafe:true,confirmation:true,roundtrip:true,ownerPreserved:true,
-  preservedBinaryBytes:data.binary.length};
+  restoredAfterNavigation:true,preservedBinaryBytes:data.binary.length};
  console.log("P07 "+test.engineName+" encrypted backup: AES-GCM, KDF, tamper, secrets, UI and restore passed");
 }).catch(e=>{console.error(e);process.exitCode=1;});

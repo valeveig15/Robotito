@@ -1,6 +1,8 @@
 # P12 — Modo Clase: grabación, silencio y recuperación
 
-Revisión: 26/11/2026, [PR #176](https://github.com/valeveig15/Robotito/pull/176). **Recorrido de software implementado y comprobado; duración prolongada y hardware físico pendientes.** Ver [P01-P12-AUDIT.md](P01-P12-AUDIT.md).
+Revisión: 26/11/2026, [PR #176](https://github.com/valeveig15/Robotito/pull/176). **Recorrido de software y grabación de dos horas con audio generado comprobados; hardware físico pendiente.** Ver [P01-P12-AUDIT.md](P01-P12-AUDIT.md).
+
+Actualización 29/11: se ejecutaron rechazo nativo de cuota en Chromium y caída real del proceso renderizador, con recuperación parcial, comprobación de bytes/SHA-256 y reproducción sin red. El ensayo breve de captura añade descarga y decodificación completa con FFmpeg. La [prueba de dos horas](https://github.com/valeveig15/Robotito/actions/runs/46297513559) pasó: 7.200,187 segundos de pared, 87.201.767 bytes y 7.200,181 segundos de audio decodificado; SHA-256 idéntico tras recarga/descarga. Resultado recuperado el 03/12/2026. [Informe y alcance](P01-P12-EXTERNAL-VALIDATION.md#almacenamiento-caída-del-navegador-y-duración).
 
 ## Funcionalidad y correcciones
 
@@ -35,7 +37,7 @@ La migración de fragmentos antiguos con Blob se prueba en un perfil normal desc
 ## Límites explícitos
 
 - Máximo de 128 MiB por grabación y 8 MiB de fragmentos pendientes de escritura. Alcanzar un límite detiene y conserva la parte confirmada. No se promete grabación ilimitada ni horas independientes de códec, cuota, RAM y dispositivo.
-- Solo se recuperan fragmentos confirmados; cerrar el proceso puede perder el fragmento sin escribir. Cerrar la página no mantiene captura. Ensayos de horas, bloqueo de pantalla y pérdida de energía requieren dispositivos físicos.
+- Solo se recuperan fragmentos confirmados; cerrar el proceso puede perder el fragmento sin escribir. Cerrar la página no mantiene captura. La duración con señal generada se ensaya en CI; bloqueo de pantalla, pérdida de energía y duración con micrófonos físicos siguen requiriendo esos dispositivos.
 - Persistencia según P07: perfil confirmado o historial de visitante consentido; sesiones anónimas en RAM, descartadas al recargar. No se guarda en secreto una conversación anónima.
 - Audio local sin red mientras la aplicación está cargada. La transcripción depende del motor ASR: si necesita red puede detenerse aunque continúe el archivo local. No se inventa texto faltante.
 - Ensamblar requiere RAM y espacio adicional. El navegador puede desalojar almacenamiento; solicitar persistencia no garantiza su concesión. Una copia descargada protege ante pérdida del dispositivo.
