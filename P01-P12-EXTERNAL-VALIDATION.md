@@ -1,6 +1,6 @@
 # Robotito — pruebas adicionales de los puntos 1 al 12
 
-Actualización: 03/12/2026. Ejecuciones iniciadas el 27/11 y 29/11; resultados recuperados y latencia completada el 03/12. Cambios y checks: [PR #179](https://github.com/valeveig15/Robotito/pull/179). Complementa la [revisión de los doce puntos](P01-P12-AUDIT.md).
+Actualización: 04/12/2026. Ejecuciones iniciadas el 27/11 y 29/11; resultados recuperados y latencia completada el 03/12. Cambios y checks de esa campaña: [PR #179](https://github.com/valeveig15/Robotito/pull/179). Complementa la [revisión de los doce puntos](P01-P12-AUDIT.md).
 
 Se ejecutaron evaluaciones con modelos reales y datos públicos, recuperación frente a fallos nativos del navegador y cambios horarios. Los resultados externos detectaron carencias de precisión que la regresión sintética no mostraba. **Los doce puntos siguen sin aceptación integral.** La grabación de dos horas reales pasó en CI, incluida su decodificación completa. Se conserva el alcance de audio generado y navegador de escritorio.
 
@@ -115,6 +115,8 @@ La prueba de duración breve grabó 6,048 segundos de pared y decodificó 6,058 
 ## Fechas y disponibilidad del entorno
 
 Las pruebas de calendario usan las reglas de zona reales de Node/ICU en UTC, Montevideo, Katmandú, Nueva York, Berlín y Lord Howe. Inyectan instantes de observación: no simulan haber esperado días. Comprueban medianoche local, límites de días de distinta duración, hora omitida, hora repetida con recarga, segundo turno si el primero no se entregó y temporizadores relativos que cruzan el cambio de hora. Los temporizadores conversacionales permanecen en RAM. [Informe de zonas](tests/reports/external-20261129/p10-p11-timezones.json).
+
+La verificación del sitio publicado el 04/12 encontró además un fallo en el recorrido completo: «¿Qué día es?» respondía con el modo día/noche. Se reprodujo antes de corregirlo; una expresión portuguesa coincidía dentro de la palabra española `que`. La regla exige ahora límites de palabra. [La nueva regresión de chat](tests/p10-calendar-dialogue-browser.js) usa el formulario visible y comprueba tres consultas de fecha, cuatro negativos de coincidencia parcial y tres consultas nocturnas explícitas. Se incorpora a la CI de Chromium, Firefox y WebKit. Este cambio del recorrido de respuesta no modifica ni vuelve a puntuar el planificador del piloto MASSIVE.
 
 El sondeo real de este Chromium encontró cero dispositivos multimedia, `NotFoundError` para cámara y micrófono, cero voces, ningún adaptador GPU y ausencia de `LanguageModel`. Los treinta pares de `Translator.availability` agotaron su plazo individual. La aplicación conserva y etiqueta el texto original si no puede traducir. Un sondeo que registra ausencia correctamente no constituye aceptación de calidad física o lingüística. [Capacidades observadas](tests/reports/external-20261129/runtime-capabilities.json).
 
