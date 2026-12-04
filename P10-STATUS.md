@@ -2,6 +2,8 @@
 
 Revisión: 23/11/2026, [PR #176](https://github.com/valeveig15/Robotito/pull/176). **Software implementado en el alcance descrito; aceptación física pendiente.** Ver [P01-P12-AUDIT.md](P01-P12-AUDIT.md).
 
+Corrección 04/12/2026: la comprobación del sitio publicado detectó que «¿Qué día es?» recibía el estado día/noche. La regla portuguesa `e dia` coincidía con el final de `que dia`; ahora exige palabras completas. La regresión envía tres preguntas desde el formulario real, comprueba la fecha del calendario y conserva consultas explícitas de modo nocturno en español, inglés y portugués.
+
 ## Comportamiento comprobable
 
 - El planificador central reconoce órdenes de reproducción de clases en español, inglés, portugués, francés, italiano y alemán. Conserva negaciones, citas, solicitud literal y autorización de fuentes; una mención incidental de una clase no reproduce audio.
@@ -15,7 +17,7 @@ Revisión: 23/11/2026, [PR #176](https://github.com/valeveig15/Robotito/pull/176
 ## Evidencia y límites
 
 - `npm run test:p10-p11`: reglas históricas, 29 comprobaciones de autorización/reproducción y 52 de administración, prioridad, ciclos y condiciones.
-- `npm run test:p10-p11:browser`: panel, ámbito temporal/persistente, reproducción de un WAV generado, fecha, ambigüedad, falta de archivo, negación, bloqueo de autoplay, propietario, dos pestañas y silencio de clase.
+- `npm run test:p10-p11:browser`: fecha por el chat visible, palabras completas frente a consultas día/noche, panel, ámbito temporal/persistente, reproducción de un WAV generado, fecha, ambigüedad, falta de archivo, negación, bloqueo de autoplay, propietario, dos pestañas y silencio de clase.
 - P04 conserva las regresiones de cancelación y aislamiento de captura/reproducción.
 
 No hay alarmas del sistema ni ejecución con pestaña cerrada, proceso suspendido o dispositivo apagado. La coordinación de pestañas usa revisiones locales; no es sincronización entre dispositivos ni garantía de entrega exactamente una vez tras un fallo de energía. La gramática es acotada y las formulaciones ambiguas requieren precisión. Faltan órdenes habladas, cambios de hora/huso y reproducción en teléfonos y altavoces físicos. Las muestras generadas no demuestran precisión de ASR ni calidad acústica.
