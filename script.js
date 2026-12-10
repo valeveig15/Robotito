@@ -2708,7 +2708,9 @@ async function getWeatherNow(){
 async function handleWeatherAndDayQuestions(rawText,planned=null){
   const text=normalizeText(rawText),lang=responseLanguage();
   const locationAsk=/(donde estoy|en que ciudad estoy|donde me encuentro|cual es mi ubicacion|what city am i in|where am i|what is my location)/.test(text);
-  const nightAsk=/(es de noche|ya es de noche|esta de noche|es de dia|ya es de dia|todavia es de dia|is it night|is it nighttime|is it day|is it daytime|e noite|é noite|e dia|é dia)/.test(text);
+  // Match complete words: Portuguese "e dia" must not consume the suffix of
+  // Spanish "que dia" or "siete dias" before the calendar answer can run.
+  const nightAsk=/\b(es de noche|ya es de noche|esta de noche|es de dia|ya es de dia|todavia es de dia|is it night|is it nighttime|is it day|is it daytime|e noite|é noite|e dia|é dia)\b/.test(text);
   // Definition of a word is NOT a request for live weather, even if it says "clima".
   if(planned?.intent==="definition"&&planned?.source!=="weather")return false;
   const weatherAsk=planned?.source==="weather"||
